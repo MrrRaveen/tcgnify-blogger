@@ -1,13 +1,25 @@
-import difflib
-import re
-from config import QUALITY_WEIGHTS, PUBLISH_THRESHOLD, DRAFT_THRESHOLD
+# quality/scorer.py — replace score_article() with this version
 
+import difflib
+from config import PUBLISH_THRESHOLD, DRAFT_THRESHOLD
+
+# Only these are true "critical" errors that must block publication and fail the job.
 CRITICAL_CHECKS = [
     "price_mismatch",
     "fabricated_history",
     "non_standard_card",
     "missing_required_metadata",
 ]
+
+
+def _find_duplicate(article, recent_posts):
+    """Exact-match title lookup. Similar-but-different titles are allowed."""
+    title_norm = article.title.strip().lower()
+    for post in recent_posts:
+        if post.get("title", "").strip().lower() == title_norm:
+            return post
+    return None
+
 
 def score_article(article, current_cards, history, recent_posts) -> dict:
     checks = []
@@ -19,13 +31,17 @@ def score_article(article, current_cards, history, recent_posts) -> dict:
     for claim in article.claims:
         card = card_by_name.get(claim["card"])
         if not card:
-            critical_errors.append(f"fabricated_history: card {claim['card']} not in current data")
+            critical_errors.append(
+                f"fabricated_history: card {claim['card']} not in current data"
+            )
             data_score -= 10
             continue
         if claim["field"] == "price" and claim["value"] is not None:
             actual = card.get("usd")
             if actual is None or abs(actual - claim["value"]) > 0.01:
-                critical_errors.append(f"price_mismatch: {claim['card']} claimed {claim['value']} actual {actual}")
+                critical_errors.append(
+                    f"price_mismatch: {claim['card']} claimed {claim['value']} actual {actual}"
+                )
                 data_score -= 10
     checks.append({"factor": "data_accuracy", "weight": 25, "score": max(0, data_score)})
 
@@ -62,15 +78,10 @@ def score_article(article, current_cards, history, recent_posts) -> dict:
         useful += 5
     checks.append({"factor": "content_usefulness", "weight": 15, "score": useful})
 
-    # 5. Originality (10)
-    originality = 10
-    for post in recent_posts[:5]:
-        ratio = difflib.SequenceMatcher(None, article.title.lower(), post.get("title", "").lower()).ratio()
-        if ratio > 0.80:
-            originality -= 10
-            critical_errors.append(f"duplicate_content: {ratio:.2f} similarity with {post.get('title')}")
-            break
-    checks.append({"factor": "originality", "weight": 10, "score": max(0, originality)})
+    # 5. Originality (10) — duplicate is a *skip*, not a *critical error*
+    duplicate_post = _find_duplicate(article, recent_posts)
+    originality = 0 if duplicate_post else 10
+    checks.append({"factor": "originality", "weight": 10, "score": originality})
 
     # 6. SEO structure (10)
     seo = 10
@@ -88,6 +99,8 @@ def score_article(article, current_cards, history, recent_posts) -> dict:
     return {
         "score": total,
         "grade": grade,
-        "critical_errors": critical_errors,
+        "critical_errors": critical_errors,          # factual only
+        "duplicate": duplicate_post is not None,
+        "duplicate_url": (duplicate_post or {}).get("url"),
         "checks": checks,
     }
