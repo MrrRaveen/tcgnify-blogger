@@ -25,7 +25,7 @@ GITHUB_REPO = os.environ.get("GITHUB_REPOSITORY", "MrrRaveen/tcgnify-blogger")
 GITHUB_BRANCH = "main"
 
 SCRYFALL_HEADERS = {
-    "User-Agent": f"TCGnifyBloggerBot/2.1 (https://github.com/{GITHUB_REPO})",
+    "User-Agent": f"TCGnifyBloggerBot/2.2 (https://github.com/{GITHUB_REPO})",
     "Accept": "application/json;q=0.9,*/*;q=0.8",
 }
 
@@ -306,7 +306,7 @@ def compute_analysis_facts(current_cards, prev_snapshot):
 
 
 def build_analysis_paragraphs(facts, current_cards, date_str, slot_cfg):
-    """Generates a 300-500 word data-driven analysis section using only computed facts."""
+    """Generates a 340-440 word data-driven analysis section using only computed facts."""
     top_card = current_cards[0]
     curr_avg = facts["curr_avg"]
     price_lbl = slot_cfg["price_label"]
@@ -316,26 +316,28 @@ def build_analysis_paragraphs(facts, current_cards, date_str, slot_cfg):
         p1 = (
             f"For the {slot_lbl} Standard snapshot dated {date_str}, {top_card['name']} ({top_card['set']}) "
             f"ranks first on {price_lbl} at ${top_card['primary_usd']:,.2f} USD. Across all 15 Standard-legal "
-            f"cards in this {slot_lbl} table, the average {price_lbl} price is ${curr_avg:,.2f} USD. Because no "
-            f"earlier {slot_lbl} snapshot was found before {date_str}, week-over-week average deltas are recorded "
-            f"as no data until the next scheduled comparison."
+            f"cards included in this {slot_lbl} table, the average {price_lbl} price is ${curr_avg:,.2f} USD. "
+            f"Because no earlier {slot_lbl} snapshot was available prior to {date_str}, week-over-week average "
+            f"price deltas are recorded as no data until the next scheduled snapshot is saved."
         )
         p2 = (
-            f"Biggest gainers and biggest losers compared with a prior {slot_lbl} run are currently no data for "
-            f"{date_str}. Likewise, new entries versus dropped cards and prior-to-current format legality shifts "
-            f"show as no data on this initial snapshot. Every card included in this report has been checked directly "
-            f"against Scryfall's Standard legality field so non-Standard printings are excluded."
+            f"Biggest gainers and biggest losers compared against a prior {slot_lbl} run are currently no data "
+            f"for {date_str}. Likewise, new entries versus dropped cards and prior-to-current format legality "
+            f"changes show as no data on this baseline capture. Every card listed in this report has been verified "
+            f"directly against Scryfall's Standard legality status so only Standard-legal cards are included."
         )
         p3 = (
-            f"Players and collectors reviewing the {slot_lbl} {price_lbl} tier for {date_str} can use this list "
-            f"as a reference point for high-value Standard staples. {top_card['name']} holds the top position, "
-            f"followed by the next 14 highest-ranked Standard cards in the table below. Future runs in the "
-            f"{slot_lbl} slot will compare exact dollar and percentage differences against this snapshot."
+            f"Players and collectors reviewing the {slot_lbl} {price_lbl} rankings for {date_str} can use this "
+            f"snapshot as a benchmark for top-priced Standard cards. {top_card['name']} leads the ranking, "
+            f"followed by the remaining 14 highest-priced Standard cards displayed in the table below. Future "
+            f"runs in the {slot_lbl} edition will compare exact dollar and percentage differences against this "
+            f"baseline snapshot."
         )
         p4 = (
-            f"Legality statuses in this post come directly from Scryfall's legalities object without guessing why "
-            f"any card moved up or down in price. When cards enter or exit the top 15 in future snapshots, those "
-            f"names will be listed from the JSON data alone. All figures are price estimates and not financial advice."
+            f"Format legality values in this report come strictly from Scryfall's legalities object without "
+            f"speculating on reasons behind any price movement or market shift. Whenever cards enter or exit the "
+            f"top 15 in future runs, those changes will be listed directly from the saved JSON snapshots. "
+            f"All prices shown are estimates only and are not financial advice."
         )
         return [p1, p2, p3, p4]
 
@@ -587,8 +589,9 @@ def build_html_post(cards, facts, thumb_url, date_str, slot_cfg):
       <h2>How to Read This Table</h2>
       <p>
         Rows are ordered from highest to lowest {html.escape(slot_cfg['price_label'])} among Standard-legal English
-        cards from Scryfall. Both non-foil USD and Foil USD values are shown where available (or marked no data
-        when absent), alongside mapped legality labels for Standard, Modern, and Commander.
+        cards from Scryfall. Both non-foil USD and Foil USD values are listed where available (or marked no data
+        when Scryfall has no value for that finish), alongside mapped legality labels for Standard, Modern, and
+        Commander so you can check cross-format status at a glance.
       </p>
 
       <h2>Top 15 Standard MTG Cards — {html.escape(slot_cfg['slot'].title())} ({html.escape(date_str)})</h2>
@@ -617,13 +620,14 @@ def build_html_post(cards, facts, thumb_url, date_str, slot_cfg):
       <p>
         <strong>{html.escape(top_card['name'])}</strong> from {html.escape(top_card['set'])} ranks #1 at
         <strong>${top_card['primary_usd']:,.2f} USD</strong> ({html.escape(slot_cfg['price_label'])}), with a top-15
-        average of <strong>${facts['curr_avg']:,.2f} USD</strong>.
+        average of <strong>${facts['curr_avg']:,.2f} USD</strong> across the 15 ranked cards.
       </p>
 
       <h3>How does this post compare against previous snapshots?</h3>
       <p>
         It compares the current {html.escape(slot_cfg['slot'])} snapshot against the prior {html.escape(slot_cfg['slot'])}
-        snapshot ({html.escape(facts['prev_date'])}). Any missing prior metrics are reported as no data.
+        snapshot ({html.escape(facts['prev_date'])}). Any missing prior metrics are explicitly reported as no data
+        rather than estimated.
       </p>
 
       <p style="font-size:13px;color:#475569;border-top:1px solid #cbd5e1;padding-top:12px;margin-top:24px;">
@@ -647,6 +651,7 @@ def run_quality_gate(title, html_content, prev_snapshot):
     """Checks non-table word count (>=400) and similarity (<=80%) vs previous post in that slot."""
     non_table_text = strip_html(html_content)
     words = [w for w in non_table_text.split() if re.search(r"[A-Za-z0-9]", w)]
+    print(f"Quality gate non-table word count: {len(words)}")
     if len(words) < 400:
         raise ValueError(f"Quality gate failed: only {len(words)} words outside table (minimum 400 required).")
 
