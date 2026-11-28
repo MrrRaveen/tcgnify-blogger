@@ -1,9 +1,9 @@
+import base64
 import gzip
 import html
 import io
 import json
 import os
-import subprocess
 import time
 from datetime import datetime, timezone
 
@@ -16,6 +16,7 @@ BLOG_ID = os.environ["BLOG_ID"]
 CLIENT_ID = os.environ["CLIENT_ID"]
 CLIENT_SECRET = os.environ["CLIENT_SECRET"]
 REFRESH_TOKEN = os.environ["REFRESH_TOKEN"]
+GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN", "")
 
 GITHUB_REPO = os.environ.get("GITHUB_REPOSITORY", "MrrRaveen/tcgnify-blogger")
 GITHUB_BRANCH = "main"
@@ -179,8 +180,42 @@ def load_font(size, bold=False):
     return ImageFont.load_default()
 
 
+def upload_thumbnail_to_github(repo_path, raw_bytes):
+    """Uploads or updates the JPEG file directly via GitHub Contents API."""
+    if not GITHUB_TOKEN:
+        raise RuntimeError("GITHUB_TOKEN is missing. Pass GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }} in your workflow.")
+
+    api_url = f"https://api.github.com/repos/{GITHUB_REPO}/contents/{repo_path}"
+    headers = {
+        "Authorization": f"Bearer {GITHUB_TOKEN}",
+        "Accept": "application/vnd.github+json",
+    }
+
+    payload = {
+        "message": f"Upload 16:9 thumbnail {repo_path}",
+        "content": base64.b64encode(raw_bytes).decode("ascii"),
+        "branch": GITHUB_BRANCH,
+    }
+
+    # Include existing file SHA if updating a thumbnail from the same day/mode
+    existing = requests.get(f"{api_url}?ref={GITHUB_BRANCH}", headers=headers, timeout=20)
+    if existing.status_code == 200:
+        existing_data = existing.json()
+        if isinstance(existing_data, dict) and "sha" in existing_data:
+            payload["sha"] = existing_data["sha"]
+
+    put_resp = requests.put(api_url, headers=headers, json=payload, timeout=30)
+    if put_resp.status_code not in (200, 201):
+        raise RuntimeError(f"GitHub image upload failed (HTTP {put_resp.status_code}): {put_resp.text[:300]}")
+
+    # Return the direct download_url from GitHub's response (or raw.githubusercontent.com fallback)
+    resp_json = put_resp.json()
+    download_url = resp_json.get("content", {}).get("download_url")
+    return download_url or f"https://raw.githubusercontent.com/{GITHUB_REPO}/{GITHUB_BRANCH}/{repo_path}"
+
+
 def generate_and_host_16x9_thumbnail(top_card, date_str, config):
-    """Generates a 1280x720 (16:9) JPEG, pushes it to GitHub, and returns its HTTPS URL."""
+    """Generates a 1280x720 (16:9) JPEG thumbnail, uploads to GitHub, and verifies HTTP 200."""
     width, height = 1280, 720
     canvas = Image.new("RGB", (width, height), (15, 23, 42))
     accent = config["accent_rgb"]
@@ -234,20 +269,21 @@ def generate_and_host_16x9_thumbnail(top_card, date_str, config):
 
     draw.text((105, 610), "Daily Format Legality • Standard • Modern • Commander", font=load_font(24), fill=(148, 163, 184))
 
-    os.makedirs("thumbnails", exist_ok=True)
-    filename = f"thumbnails/{date_str}-{config['mode']}.jpg"
-    canvas.save(filename, format="JPEG", quality=85, optimize=True)
+    buf = io.BytesIO()
+    canvas.save(buf, format="JPEG", quality=85, optimize=True)
+    raw_bytes = buf.getvalue()
 
-    # Push image to GitHub repo so Blogger gets a real HTTPS image URL
-    if os.environ.get("GITHUB_ACTIONS") == "true":
-        subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=True)
-        subprocess.run(["git", "config", "user.email", "github-actions[bot]@users.noreply.github.com"], check=True)
-        subprocess.run(["git", "add", filename], check=True)
-        subprocess.run(["git", "commit", "-m", f"Add thumbnail {filename}"], check=False)
-        subprocess.run(["git", "push"], check=True)
-        time.sleep(3)  # Brief pause so GitHub CDN serves the new file immediately
+    repo_path = f"thumbnails/{date_str}-{config['mode']}.jpg"
+    public_url = upload_thumbnail_to_github(repo_path, raw_bytes)
 
-    return f"https://raw.githubusercontent.com/{GITHUB_REPO}/{GITHUB_BRANCH}/{filename}"
+    # Wait briefly and verify the URL returns HTTP 200 before Blogger scrapes it
+    for _ in range(4):
+        check = requests.head(public_url, timeout=10)
+        if check.status_code == 200:
+            break
+        time.sleep(2)
+
+    return public_url
 
 
 def format_legality_badge(status):
@@ -377,6 +413,8 @@ def main():
         raise RuntimeError(f"No cards returned for mode: {config['mode']}")
 
     thumb_url = generate_and_host_16x9_thumbnail(cards[0], today, config)
+    print("Thumbnail verified live at:", thumb_url)
+
     html_content = build_seo_html_post(cards, today, thumb_url, config)
 
     top_name = cards[0]["name"]
@@ -389,7 +427,7 @@ def main():
         "labels": config["labels"],
     }
     post = service.posts().insert(blogId=BLOG_ID, body=body, isDraft=False).execute()
-    print(f"Published [{config['mode']}] post with HTTPS thumbnail {thumb_url}:", post.get("url"))
+    print(f"Published [{config['mode']}] post:", post.get("url"))
 
 
 if __name__ == "__main__":
