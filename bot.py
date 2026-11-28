@@ -1,4 +1,6 @@
+import base64
 import gzip
+import html
 import io
 import json
 import os
@@ -8,6 +10,7 @@ from datetime import datetime, timezone
 import requests
 from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
+from PIL import Image, ImageDraw, ImageFont
 
 BLOG_ID = os.environ["BLOG_ID"]
 CLIENT_ID = os.environ["CLIENT_ID"]
@@ -18,6 +21,37 @@ SCRYFALL_HEADERS = {
     "User-Agent": "TCGnifyBloggerBot/1.0 (https://github.com/MrrRaveen/tcgnify-blogger)",
     "Accept": "application/json;q=0.9,*/*;q=0.8",
 }
+
+
+def get_edition_config(utc_hour):
+    """Selects 1 of 3 distinct daily editions aligned with peak European traffic windows."""
+    if utc_hour < 10:
+        return {
+            "mode": "standard",
+            "badge": "EUROPE MORNING • STANDARD",
+            "title_prefix": "Top 15 Standard MTG Card Prices & Legality",
+            "subtitle": "Standard Format Meta & Market Tracker",
+            "accent_rgb": (14, 165, 233),  # Sky blue
+            "labels": ["MTG Standard", "MTG Prices", "Magic The Gathering", "TCG Market"],
+        }
+    elif utc_hour < 15:
+        return {
+            "mode": "commander",
+            "badge": "EUROPE MIDDAY • COMMANDER",
+            "title_prefix": "Top 15 Commander (EDH) MTG Card Prices & Legality",
+            "subtitle": "Commander Staples & Market Tracker",
+            "accent_rgb": (245, 158, 11),  # Amber gold
+            "labels": ["MTG Commander", "EDH Staples", "MTG Prices", "Format Legality"],
+        }
+    else:
+        return {
+            "mode": "foil",
+            "badge": "EUROPE EVENING • FOIL & RARE",
+            "title_prefix": "Top 15 Most Expensive Foil MTG Cards & Legality",
+            "subtitle": "Collector Foil Market & Format Legality",
+            "accent_rgb": (168, 85, 247),  # Royal purple
+            "labels": ["MTG Foil Prices", "Rare MTG Cards", "Magic The Gathering", "TCG Market"],
+        }
 
 
 def get_blogger_service():
@@ -44,9 +78,9 @@ def fetch_bulk_data_info(max_retries=3):
             data = resp.json()
             if "jsonl_download_uri" in data:
                 return data
-            print(f"Attempt {attempt + 1}: Missing 'jsonl_download_uri' in payload: {str(data)[:300]}")
+            print(f"Attempt {attempt + 1}: Missing 'jsonl_download_uri': {str(data)[:300]}")
         else:
-            print(f"Attempt {attempt + 1}: Scryfall returned HTTP {resp.status_code}: {resp.text[:200]}")
+            print(f"Attempt {attempt + 1}: Scryfall HTTP {resp.status_code}: {resp.text[:200]}")
 
         if attempt < max_retries - 1:
             time.sleep(5 * (attempt + 1))
@@ -56,14 +90,26 @@ def fetch_bulk_data_info(max_retries=3):
     raise RuntimeError(f"Failed to get valid Scryfall bulk-data info (HTTP {status}): {body}")
 
 
-def get_top_priced_cards(limit=15, min_usd=5.0):
+def extract_art_crop(card):
+    image_uris = card.get("image_uris")
+    if image_uris and image_uris.get("art_crop"):
+        return image_uris["art_crop"]
+    faces = card.get("card_faces")
+    if faces and isinstance(faces, list):
+        face_uris = faces[0].get("image_uris", {})
+        if face_uris.get("art_crop"):
+            return face_uris["art_crop"]
+    return None
+
+
+def get_cards_for_mode(mode, limit=15, min_usd=5.0):
     bulk_info = fetch_bulk_data_info()
     download_url = bulk_info["jsonl_download_uri"]
 
     cards_resp = requests.get(download_url, headers=SCRYFALL_HEADERS, timeout=120, stream=True)
     cards_resp.raise_for_status()
 
-    priced = []
+    results = []
     with gzip.GzipFile(fileobj=io.BytesIO(cards_resp.content)) as gz:
         for line in gz:
             line = line.strip()
@@ -74,78 +120,266 @@ def get_top_priced_cards(limit=15, min_usd=5.0):
             except (json.JSONDecodeError, UnicodeDecodeError):
                 continue
 
-            usd = c.get("prices", {}).get("usd")
-            if usd:
-                try:
-                    val = float(usd)
-                    if val >= min_usd:
-                        legalities = c.get("legalities", {})
-                        priced.append(
-                            {
-                                "name": c.get("name", "Unknown Card"),
-                                "set": c.get("set_name", "Unknown Set"),
-                                "usd": val,
-                                "legal_standard": legalities.get("standard", "unknown"),
-                                "legal_commander": legalities.get("commander", "unknown"),
-                            }
-                        )
-                except (ValueError, TypeError):
+            if c.get("lang") != "en":
+                continue
+
+            legalities = c.get("legalities", {})
+            prices = c.get("prices", {})
+
+            if mode == "standard":
+                if legalities.get("standard") != "legal":
                     continue
+                raw_price = prices.get("usd")
+            elif mode == "commander":
+                if legalities.get("commander") != "legal":
+                    continue
+                raw_price = prices.get("usd")
+            else:  # foil edition
+                raw_price = prices.get("usd_foil")
 
-    priced.sort(key=lambda x: x["usd"], reverse=True)
-    return priced[:limit]
+            if not raw_price:
+                continue
+
+            try:
+                val = float(raw_price)
+                if val >= min_usd:
+                    results.append(
+                        {
+                            "name": c.get("name", "Unknown Card"),
+                            "set": c.get("set_name", "Unknown Set"),
+                            "set_code": c.get("set", "").upper(),
+                            "type_line": c.get("type_line", "Card"),
+                            "primary_usd": val,
+                            "usd": float(prices["usd"]) if prices.get("usd") else None,
+                            "usd_foil": float(prices["usd_foil"]) if prices.get("usd_foil") else None,
+                            "legal_standard": legalities.get("standard", "not_legal"),
+                            "legal_modern": legalities.get("modern", "not_legal"),
+                            "legal_commander": legalities.get("commander", "not_legal"),
+                            "art_crop": extract_art_crop(c),
+                        }
+                    )
+            except (ValueError, TypeError):
+                continue
+
+    results.sort(key=lambda x: x["primary_usd"], reverse=True)
+    return results[:limit]
 
 
-def build_html_post(cards, date_str):
+def load_font(size, bold=False):
+    candidates = [
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf" if bold else "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+        "arialbd.ttf" if bold else "arial.ttf",
+    ]
+    for path in candidates:
+        if os.path.exists(path):
+            return ImageFont.truetype(path, size)
+    return ImageFont.load_default()
+
+
+def generate_16x9_thumbnail_data_uri(top_card, date_str, config):
+    """Generates a 1280x720 (16:9) JPEG thumbnail with card artwork and edition styling."""
+    width, height = 1280, 720
+    canvas = Image.new("RGB", (width, height), (15, 23, 42))
+    accent = config["accent_rgb"]
+
+    art_url = top_card.get("art_crop")
+    if art_url:
+        try:
+            art_resp = requests.get(art_url, headers=SCRYFALL_HEADERS, timeout=20)
+            if art_resp.status_code == 200:
+                art_img = Image.open(io.BytesIO(art_resp.content)).convert("RGB")
+                scale = max(width / art_img.width, height / art_img.height)
+                new_w, new_h = int(art_img.width * scale), int(art_img.height * scale)
+                art_img = art_img.resize((new_w, new_h), Image.Resampling.LANCZOS)
+                left = (new_w - width) // 2
+                top = (new_h - height) // 2
+                canvas = art_img.crop((left, top, left + width, top + height))
+        except Exception as exc:
+            print(f"Thumbnail art download skipped: {exc}")
+
+    overlay = Image.new("RGBA", (width, height), (0, 0, 0, 0))
+    draw_ov = ImageDraw.Draw(overlay)
+    for x in range(width):
+        ratio = x / width
+        alpha = int(238 * (1 - ratio * 0.65))
+        draw_ov.line([(x, 0), (x, height)], fill=(10, 15, 28, alpha))
+
+    canvas = Image.alpha_composite(canvas.convert("RGBA"), overlay).convert("RGB")
+    draw = ImageDraw.Draw(canvas)
+
+    # Vertical accent stripe
+    draw.rectangle([(64, 70), (76, 650)], fill=accent)
+
+    font_tag = load_font(26, bold=True)
+    font_title = load_font(56, bold=True)
+    font_sub = load_font(32, bold=False)
+    font_badge = load_font(30, bold=True)
+
+    # Top edition badge
+    draw.rounded_rectangle([(105, 75), (690, 126)], radius=10, fill=accent)
+    draw.text((125, 86), f"{config['badge']} • {date_str}", font=font_tag, fill=(15, 23, 42))
+
+    # Main headline
+    draw.text((105, 165), "Magic: The Gathering", font=font_title, fill=(255, 255, 255))
+    draw.text((105, 235), config["subtitle"], font=font_title, fill=(255, 255, 255))
+
+    # Featured #1 card spotlight
+    card_name = top_card["name"][:34] + ("..." if len(top_card["name"]) > 34 else "")
+    draw.text((105, 350), f"#1 Ranked Card: {card_name}", font=font_sub, fill=(226, 232, 240))
+    draw.text((105, 400), f"Expansion: {top_card['set'][:38]}", font=font_sub, fill=(148, 163, 184))
+
+    # Price highlight pill
+    label_txt = "Foil Price" if config["mode"] == "foil" else "Market Price"
+    price_text = f"{label_txt}: ${top_card['primary_usd']:,.2f} USD"
+    draw.rounded_rectangle([(105, 490), (620, 560)], radius=12, fill=(16, 185, 129))
+    draw.text((130, 508), price_text, font=font_badge, fill=(255, 255, 255))
+
+    # Footer
+    draw.text((105, 610), "Daily Format Legality • Standard • Modern • Commander", font=load_font(24), fill=(148, 163, 184))
+
+    buf = io.BytesIO()
+    canvas.save(buf, format="JPEG", quality=82, optimize=True)
+    b64 = base64.b64encode(buf.getvalue()).decode("ascii")
+    return f"data:image/jpeg;base64,{b64}"
+
+
+def format_legality_badge(status):
+    clean = status.replace("_", " ").title()
+    if status == "legal":
+        return '<span style="color:#065f46;background:#d1fae5;padding:3px 8px;border-radius:4px;font-weight:600;font-size:12px;">Legal</span>'
+    if status == "banned":
+        return '<span style="color:#991b1b;background:#fee2e2;padding:3px 8px;border-radius:4px;font-weight:600;font-size:12px;">Banned</span>'
+    return f'<span style="color:#475569;background:#f1f5f9;padding:3px 8px;border-radius:4px;font-size:12px;">{html.escape(clean)}</span>'
+
+
+def build_seo_html_post(cards, date_str, thumb_data_uri, config):
+    top_card = cards[0]
+    avg_price = sum(c["primary_usd"] for c in cards) / len(cards)
+    price_type_label = "Foil USD" if config["mode"] == "foil" else "USD Market Price"
+
     rows = ""
     for i, c in enumerate(cards, start=1):
+        reg_str = f"${c['usd']:,.2f}" if c.get("usd") is not None else "—"
+        foil_str = f"${c['usd_foil']:,.2f}" if c.get("usd_foil") is not None else "—"
         rows += f"""
-        <tr>
-          <td>{i}</td>
-          <td><strong>{c['name']}</strong></td>
-          <td>{c['set']}</td>
-          <td>${c['usd']:.2f}</td>
-          <td>{c['legal_standard'].title()}</td>
-          <td>{c['legal_commander'].title()}</td>
+        <tr style="border-bottom:1px solid #e2e8f0;">
+          <td style="padding:10px;font-weight:700;color:#334155;">{i}</td>
+          <td style="padding:10px;">
+            <strong style="color:#0f172a;">{html.escape(c['name'])}</strong><br/>
+            <span style="font-size:12px;color:#64748b;">{html.escape(c['type_line'])}</span>
+          </td>
+          <td style="padding:10px;color:#334155;">{html.escape(c['set'])} <small>({html.escape(c['set_code'])})</small></td>
+          <td style="padding:10px;font-weight:700;color:#047857;">{reg_str}</td>
+          <td style="padding:10px;font-weight:700;color:#6d28d9;">{foil_str}</td>
+          <td style="padding:10px;">{format_legality_badge(c['legal_standard'])}</td>
+          <td style="padding:10px;">{format_legality_badge(c['legal_modern'])}</td>
+          <td style="padding:10px;">{format_legality_badge(c['legal_commander'])}</td>
         </tr>
         """
 
+    schema_json = json.dumps(
+        {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": f"{config['title_prefix']} ({date_str})",
+            "datePublished": f"{date_str}T12:00:00Z",
+            "dateModified": f"{date_str}T12:00:00Z",
+            "description": f"{config['subtitle']} for {date_str}. #1 card: {top_card['name']} at ${top_card['primary_usd']:,.2f} USD.",
+            "about": {"@type": "Thing", "name": "Magic: The Gathering"},
+        }
+    )
+
     return f"""
-    <p>Daily market snapshot and format legality table for Magic: The Gathering cards on <strong>{date_str}</strong>.</p>
-    <table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
-      <thead>
-        <tr>
-          <th>#</th>
-          <th>Card Name</th>
-          <th>Set</th>
-          <th>USD Price</th>
-          <th>Standard</th>
-          <th>Commander</th>
-        </tr>
-      </thead>
-      <tbody>
-        {rows}
-      </tbody>
-    </table>
-    <p><small>Data source: Scryfall API. Prices are estimates and may change daily.</small></p>
+    <article style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.65; color: #1e293b;">
+      <figure style="margin: 0 0 22px 0;">
+        <img src="{thumb_data_uri}"
+             alt="{html.escape(config['title_prefix'])} for {date_str} featuring {html.escape(top_card['name'])}"
+             width="1280" height="720"
+             style="width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 10px; display: block; box-shadow: 0 4px 14px rgba(0,0,0,0.12);" />
+        <figcaption style="font-size: 13px; color: #64748b; margin-top: 6px; text-align: center;">
+          {html.escape(config['subtitle'])} ({date_str}) — Spotlight: {html.escape(top_card['name'])} (${top_card['primary_usd']:,.2f} USD)
+        </figcaption>
+      </figure>
+
+      <p>
+        Welcome to our <strong>{html.escape(config['subtitle'])}</strong> for <strong>{date_str}</strong>.
+        Leading today's rankings is <strong>{html.escape(top_card['name'])}</strong> from <em>{html.escape(top_card['set'])}</em> at
+        <strong>${top_card['primary_usd']:,.2f} USD</strong> ({price_type_label}), with an average value of <strong>${avg_price:,.2f} USD</strong> across the top {len(cards)} cards.
+      </p>
+
+      <div style="background: #f8fafc; border-left: 4px solid #0f172a; padding: 14px 18px; border-radius: 6px; margin: 20px 0;">
+        <h2 style="margin: 0 0 8px 0; font-size: 18px; color: #0f172a;">Market Highlights ({date_str})</h2>
+        <ul style="margin: 0; padding-left: 20px;">
+          <li><strong>#1 Top Ranked Card:</strong> {html.escape(top_card['name'])} ({html.escape(top_card['set'])}) — <strong>${top_card['primary_usd']:,.2f} USD</strong></li>
+          <li><strong>Top {len(cards)} Average Value:</strong> ${avg_price:,.2f} USD ({price_type_label})</li>
+          <li><strong>Report Edition:</strong> {html.escape(config['subtitle'])}</li>
+        </ul>
+      </div>
+
+      <h2 style="font-size: 22px; color: #0f172a; margin-top: 26px;">{html.escape(config['title_prefix'])} ({date_str})</h2>
+      <div style="overflow-x: auto; margin: 16px 0;">
+        <table style="border-collapse: collapse; width: 100%; min-width: 680px; font-size: 14px; text-align: left;">
+          <thead>
+            <tr style="background: #0f172a; color: #ffffff;">
+              <th style="padding: 12px 10px;">Rank</th>
+              <th style="padding: 12px 10px;">Card Name &amp; Type</th>
+              <th style="padding: 12px 10px;">Set</th>
+              <th style="padding: 12px 10px;">Regular USD</th>
+              <th style="padding: 12px 10px;">Foil USD</th>
+              <th style="padding: 12px 10px;">Standard</th>
+              <th style="padding: 12px 10px;">Modern</th>
+              <th style="padding: 12px 10px;">Commander</th>
+            </tr>
+          </thead>
+          <tbody>
+            {rows}
+          </tbody>
+        </table>
+      </div>
+
+      <h2 style="font-size: 20px; color: #0f172a; margin-top: 28px;">Frequently Asked Questions</h2>
+      <h3 style="font-size: 16px; color: #1e293b; margin-bottom: 4px;">Which card ranks #1 in today's {html.escape(config['subtitle'])}?</h3>
+      <p style="margin-top: 0;">
+        On {date_str}, <strong>{html.escape(top_card['name'])}</strong> from <em>{html.escape(top_card['set'])}</em> holds the #1 spot at <strong>${top_card['primary_usd']:,.2f} USD</strong>.
+      </p>
+
+      <h3 style="font-size: 16px; color: #1e293b; margin-bottom: 4px;">Where do these MTG prices and legality checks come from?</h3>
+      <p style="margin-top: 0;">
+        All market estimates and official format legalities (Standard, Modern, and Commander) are updated automatically from Scryfall's daily card feeds.
+      </p>
+
+      <p style="font-size: 12px; color: #64748b; border-top: 1px solid #e2e8f0; padding-top: 12px; margin-top: 24px;">
+        <strong>Disclaimer:</strong> Market prices are estimates sourced via the Scryfall API and fluctuate based on condition, printing, and vendor stock.
+      </p>
+
+      <script type="application/ld+json">{schema_json}</script>
+    </article>
     """
 
 
 def main():
-    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    cards = get_top_priced_cards(limit=15, min_usd=5.0)
-    html_content = build_html_post(cards, today)
+    now_utc = datetime.now(timezone.utc)
+    today = now_utc.strftime("%Y-%m-%d")
+    config = get_edition_config(now_utc.hour)
 
+    cards = get_cards_for_mode(config["mode"], limit=15, min_usd=5.0)
+    if not cards:
+        raise RuntimeError(f"No cards returned for mode: {config['mode']}")
+
+    thumb_data_uri = generate_16x9_thumbnail_data_uri(cards[0], today, config)
+    html_content = build_seo_html_post(cards, today, thumb_data_uri, config)
+
+    top_name = cards[0]["name"]
     service = get_blogger_service()
     body = {
         "kind": "blogger#post",
         "blog": {"id": BLOG_ID},
-        "title": f"MTG Card Prices & Format Legality Tracker ({today})",
+        "title": f"{config['title_prefix']} ({today}) – {top_name} Leads",
         "content": html_content,
-        "labels": ["MTG", "TCG Prices", "Format Legality"],
+        "labels": config["labels"],
     }
     post = service.posts().insert(blogId=BLOG_ID, body=body, isDraft=False).execute()
-    print("Published post:", post.get("url"))
+    print(f"Published [{config['mode']}] post:", post.get("url"))
 
 
 if __name__ == "__main__":
