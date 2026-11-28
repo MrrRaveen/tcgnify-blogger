@@ -1,9 +1,9 @@
-import base64
 import gzip
 import html
 import io
 import json
 import os
+import subprocess
 import time
 from datetime import datetime, timezone
 
@@ -17,8 +17,11 @@ CLIENT_ID = os.environ["CLIENT_ID"]
 CLIENT_SECRET = os.environ["CLIENT_SECRET"]
 REFRESH_TOKEN = os.environ["REFRESH_TOKEN"]
 
+GITHUB_REPO = os.environ.get("GITHUB_REPOSITORY", "MrrRaveen/tcgnify-blogger")
+GITHUB_BRANCH = "main"
+
 SCRYFALL_HEADERS = {
-    "User-Agent": "TCGnifyBloggerBot/1.0 (https://github.com/MrrRaveen/tcgnify-blogger)",
+    "User-Agent": f"TCGnifyBloggerBot/1.0 (https://github.com/{GITHUB_REPO})",
     "Accept": "application/json;q=0.9,*/*;q=0.8",
 }
 
@@ -31,7 +34,7 @@ def get_edition_config(utc_hour):
             "badge": "EUROPE MORNING • STANDARD",
             "title_prefix": "Top 15 Standard MTG Card Prices & Legality",
             "subtitle": "Standard Format Meta & Market Tracker",
-            "accent_rgb": (14, 165, 233),  # Sky blue
+            "accent_rgb": (14, 165, 233),
             "labels": ["MTG Standard", "MTG Prices", "Magic The Gathering", "TCG Market"],
         }
     elif utc_hour < 15:
@@ -40,7 +43,7 @@ def get_edition_config(utc_hour):
             "badge": "EUROPE MIDDAY • COMMANDER",
             "title_prefix": "Top 15 Commander (EDH) MTG Card Prices & Legality",
             "subtitle": "Commander Staples & Market Tracker",
-            "accent_rgb": (245, 158, 11),  # Amber gold
+            "accent_rgb": (245, 158, 11),
             "labels": ["MTG Commander", "EDH Staples", "MTG Prices", "Format Legality"],
         }
     else:
@@ -49,7 +52,7 @@ def get_edition_config(utc_hour):
             "badge": "EUROPE EVENING • FOIL & RARE",
             "title_prefix": "Top 15 Most Expensive Foil MTG Cards & Legality",
             "subtitle": "Collector Foil Market & Format Legality",
-            "accent_rgb": (168, 85, 247),  # Royal purple
+            "accent_rgb": (168, 85, 247),
             "labels": ["MTG Foil Prices", "Rare MTG Cards", "Magic The Gathering", "TCG Market"],
         }
 
@@ -134,7 +137,7 @@ def get_cards_for_mode(mode, limit=15, min_usd=5.0):
                 if legalities.get("commander") != "legal":
                     continue
                 raw_price = prices.get("usd")
-            else:  # foil edition
+            else:
                 raw_price = prices.get("usd_foil")
 
             if not raw_price:
@@ -176,8 +179,8 @@ def load_font(size, bold=False):
     return ImageFont.load_default()
 
 
-def generate_16x9_thumbnail_data_uri(top_card, date_str, config):
-    """Generates a 1280x720 (16:9) JPEG thumbnail with card artwork and edition styling."""
+def generate_and_host_16x9_thumbnail(top_card, date_str, config):
+    """Generates a 1280x720 (16:9) JPEG, pushes it to GitHub, and returns its HTTPS URL."""
     width, height = 1280, 720
     canvas = Image.new("RGB", (width, height), (15, 23, 42))
     accent = config["accent_rgb"]
@@ -207,7 +210,6 @@ def generate_16x9_thumbnail_data_uri(top_card, date_str, config):
     canvas = Image.alpha_composite(canvas.convert("RGBA"), overlay).convert("RGB")
     draw = ImageDraw.Draw(canvas)
 
-    # Vertical accent stripe
     draw.rectangle([(64, 70), (76, 650)], fill=accent)
 
     font_tag = load_font(26, bold=True)
@@ -215,32 +217,37 @@ def generate_16x9_thumbnail_data_uri(top_card, date_str, config):
     font_sub = load_font(32, bold=False)
     font_badge = load_font(30, bold=True)
 
-    # Top edition badge
     draw.rounded_rectangle([(105, 75), (690, 126)], radius=10, fill=accent)
     draw.text((125, 86), f"{config['badge']} • {date_str}", font=font_tag, fill=(15, 23, 42))
 
-    # Main headline
     draw.text((105, 165), "Magic: The Gathering", font=font_title, fill=(255, 255, 255))
     draw.text((105, 235), config["subtitle"], font=font_title, fill=(255, 255, 255))
 
-    # Featured #1 card spotlight
     card_name = top_card["name"][:34] + ("..." if len(top_card["name"]) > 34 else "")
     draw.text((105, 350), f"#1 Ranked Card: {card_name}", font=font_sub, fill=(226, 232, 240))
     draw.text((105, 400), f"Expansion: {top_card['set'][:38]}", font=font_sub, fill=(148, 163, 184))
 
-    # Price highlight pill
     label_txt = "Foil Price" if config["mode"] == "foil" else "Market Price"
     price_text = f"{label_txt}: ${top_card['primary_usd']:,.2f} USD"
     draw.rounded_rectangle([(105, 490), (620, 560)], radius=12, fill=(16, 185, 129))
     draw.text((130, 508), price_text, font=font_badge, fill=(255, 255, 255))
 
-    # Footer
     draw.text((105, 610), "Daily Format Legality • Standard • Modern • Commander", font=load_font(24), fill=(148, 163, 184))
 
-    buf = io.BytesIO()
-    canvas.save(buf, format="JPEG", quality=82, optimize=True)
-    b64 = base64.b64encode(buf.getvalue()).decode("ascii")
-    return f"data:image/jpeg;base64,{b64}"
+    os.makedirs("thumbnails", exist_ok=True)
+    filename = f"thumbnails/{date_str}-{config['mode']}.jpg"
+    canvas.save(filename, format="JPEG", quality=85, optimize=True)
+
+    # Push image to GitHub repo so Blogger gets a real HTTPS image URL
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=True)
+        subprocess.run(["git", "config", "user.email", "github-actions[bot]@users.noreply.github.com"], check=True)
+        subprocess.run(["git", "add", filename], check=True)
+        subprocess.run(["git", "commit", "-m", f"Add thumbnail {filename}"], check=False)
+        subprocess.run(["git", "push"], check=True)
+        time.sleep(3)  # Brief pause so GitHub CDN serves the new file immediately
+
+    return f"https://raw.githubusercontent.com/{GITHUB_REPO}/{GITHUB_BRANCH}/{filename}"
 
 
 def format_legality_badge(status):
@@ -252,7 +259,7 @@ def format_legality_badge(status):
     return f'<span style="color:#475569;background:#f1f5f9;padding:3px 8px;border-radius:4px;font-size:12px;">{html.escape(clean)}</span>'
 
 
-def build_seo_html_post(cards, date_str, thumb_data_uri, config):
+def build_seo_html_post(cards, date_str, thumb_url, config):
     top_card = cards[0]
     avg_price = sum(c["primary_usd"] for c in cards) / len(cards)
     price_type_label = "Foil USD" if config["mode"] == "foil" else "USD Market Price"
@@ -282,6 +289,7 @@ def build_seo_html_post(cards, date_str, thumb_data_uri, config):
             "@context": "https://schema.org",
             "@type": "Article",
             "headline": f"{config['title_prefix']} ({date_str})",
+            "image": [thumb_url],
             "datePublished": f"{date_str}T12:00:00Z",
             "dateModified": f"{date_str}T12:00:00Z",
             "description": f"{config['subtitle']} for {date_str}. #1 card: {top_card['name']} at ${top_card['primary_usd']:,.2f} USD.",
@@ -291,15 +299,17 @@ def build_seo_html_post(cards, date_str, thumb_data_uri, config):
 
     return f"""
     <article style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.65; color: #1e293b;">
-      <figure style="margin: 0 0 22px 0;">
-        <img src="{thumb_data_uri}"
-             alt="{html.escape(config['title_prefix'])} for {date_str} featuring {html.escape(top_card['name'])}"
-             width="1280" height="720"
-             style="width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 10px; display: block; box-shadow: 0 4px 14px rgba(0,0,0,0.12);" />
-        <figcaption style="font-size: 13px; color: #64748b; margin-top: 6px; text-align: center;">
+      <div class="separator" style="clear: both; text-align: center; margin-bottom: 22px;">
+        <a href="{thumb_url}" style="margin-left: 1em; margin-right: 1em;">
+          <img src="{thumb_url}"
+               alt="{html.escape(config['title_prefix'])} for {date_str} featuring {html.escape(top_card['name'])}"
+               width="1280" height="720" border="0"
+               style="width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 10px; display: block; box-shadow: 0 4px 14px rgba(0,0,0,0.12);" />
+        </a>
+        <p style="font-size: 13px; color: #64748b; margin-top: 6px; text-align: center;">
           {html.escape(config['subtitle'])} ({date_str}) — Spotlight: {html.escape(top_card['name'])} (${top_card['primary_usd']:,.2f} USD)
-        </figcaption>
-      </figure>
+        </p>
+      </div>
 
       <p>
         Welcome to our <strong>{html.escape(config['subtitle'])}</strong> for <strong>{date_str}</strong>.
@@ -366,8 +376,8 @@ def main():
     if not cards:
         raise RuntimeError(f"No cards returned for mode: {config['mode']}")
 
-    thumb_data_uri = generate_16x9_thumbnail_data_uri(cards[0], today, config)
-    html_content = build_seo_html_post(cards, today, thumb_data_uri, config)
+    thumb_url = generate_and_host_16x9_thumbnail(cards[0], today, config)
+    html_content = build_seo_html_post(cards, today, thumb_url, config)
 
     top_name = cards[0]["name"]
     service = get_blogger_service()
@@ -379,7 +389,7 @@ def main():
         "labels": config["labels"],
     }
     post = service.posts().insert(blogId=BLOG_ID, body=body, isDraft=False).execute()
-    print(f"Published [{config['mode']}] post:", post.get("url"))
+    print(f"Published [{config['mode']}] post with HTTPS thumbnail {thumb_url}:", post.get("url"))
 
 
 if __name__ == "__main__":
