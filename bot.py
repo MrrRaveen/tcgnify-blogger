@@ -1,3 +1,6 @@
+import gzip
+import io
+import json
 import os
 import time
 from datetime import datetime, timezone
@@ -13,7 +16,7 @@ REFRESH_TOKEN = os.environ["REFRESH_TOKEN"]
 
 SCRYFALL_HEADERS = {
     "User-Agent": "TCGnifyBloggerBot/1.0 (https://github.com/MrrRaveen/tcgnify-blogger)",
-    "Accept": "application/json",
+    "Accept": "application/json;q=0.9,*/*;q=0.8",
 }
 
 
@@ -39,9 +42,9 @@ def fetch_bulk_data_info(max_retries=3):
 
         if resp.status_code == 200:
             data = resp.json()
-            if "download_uri" in data:
+            if "jsonl_download_uri" in data:
                 return data
-            print(f"Attempt {attempt + 1}: Missing 'download_uri' in payload: {str(data)[:300]}")
+            print(f"Attempt {attempt + 1}: Missing 'jsonl_download_uri' in payload: {str(data)[:300]}")
         else:
             print(f"Attempt {attempt + 1}: Scryfall returned HTTP {resp.status_code}: {resp.text[:200]}")
 
@@ -55,31 +58,39 @@ def fetch_bulk_data_info(max_retries=3):
 
 def get_top_priced_cards(limit=15, min_usd=5.0):
     bulk_info = fetch_bulk_data_info()
-    download_url = bulk_info["download_uri"]
+    download_url = bulk_info["jsonl_download_uri"]
 
-    cards_resp = requests.get(download_url, headers=SCRYFALL_HEADERS, timeout=120)
+    cards_resp = requests.get(download_url, headers=SCRYFALL_HEADERS, timeout=120, stream=True)
     cards_resp.raise_for_status()
-    cards = cards_resp.json()
 
     priced = []
-    for c in cards:
-        usd = c.get("prices", {}).get("usd")
-        if usd:
-            try:
-                val = float(usd)
-                if val >= min_usd:
-                    legalities = c.get("legalities", {})
-                    priced.append(
-                        {
-                            "name": c.get("name", "Unknown Card"),
-                            "set": c.get("set_name", "Unknown Set"),
-                            "usd": val,
-                            "legal_standard": legalities.get("standard", "unknown"),
-                            "legal_commander": legalities.get("commander", "unknown"),
-                        }
-                    )
-            except (ValueError, TypeError):
+    with gzip.GzipFile(fileobj=io.BytesIO(cards_resp.content)) as gz:
+        for line in gz:
+            line = line.strip()
+            if not line:
                 continue
+            try:
+                c = json.loads(line.decode("utf-8"))
+            except (json.JSONDecodeError, UnicodeDecodeError):
+                continue
+
+            usd = c.get("prices", {}).get("usd")
+            if usd:
+                try:
+                    val = float(usd)
+                    if val >= min_usd:
+                        legalities = c.get("legalities", {})
+                        priced.append(
+                            {
+                                "name": c.get("name", "Unknown Card"),
+                                "set": c.get("set_name", "Unknown Set"),
+                                "usd": val,
+                                "legal_standard": legalities.get("standard", "unknown"),
+                                "legal_commander": legalities.get("commander", "unknown"),
+                            }
+                        )
+                except (ValueError, TypeError):
+                    continue
 
     priced.sort(key=lambda x: x["usd"], reverse=True)
     return priced[:limit]
