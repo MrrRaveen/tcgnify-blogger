@@ -5,7 +5,10 @@ on:
     - cron: "0 8 * * *"   # 09:00 CET (Europe Morning Peak)
     - cron: "0 12 * * *"  # 13:00 CET (Europe Lunch Peak)
     - cron: "0 18 * * *"  # 19:00 CET (Europe Evening Prime Time)
-  workflow_dispatch:       # Manual test trigger anytime
+  workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   publish:
