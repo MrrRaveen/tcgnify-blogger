@@ -1,6 +1,8 @@
 import os
-import requests
+import time
 from datetime import datetime, timezone
+
+import requests
 from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
 
@@ -8,6 +10,11 @@ BLOG_ID = os.environ["BLOG_ID"]
 CLIENT_ID = os.environ["CLIENT_ID"]
 CLIENT_SECRET = os.environ["CLIENT_SECRET"]
 REFRESH_TOKEN = os.environ["REFRESH_TOKEN"]
+
+SCRYFALL_HEADERS = {
+    "User-Agent": "TCGnifyBloggerBot/1.0 (https://github.com/MrrRaveen/tcgnify-blogger)",
+    "Accept": "application/json",
+}
 
 
 def get_blogger_service():
@@ -22,11 +29,37 @@ def get_blogger_service():
     return build("blogger", "v3", credentials=creds)
 
 
-def get_top_priced_cards(limit=15):
-    # Scryfall bulk data endpoint gives daily card exports with prices
-    bulk_info = requests.get("https://api.scryfall.com/bulk-data/default-cards", timeout=30).json()
+def fetch_bulk_data_info(max_retries=3):
+    url = "https://api.scryfall.com/bulk-data/default-cards"
+    last_resp = None
+
+    for attempt in range(max_retries):
+        resp = requests.get(url, headers=SCRYFALL_HEADERS, timeout=30)
+        last_resp = resp
+
+        if resp.status_code == 200:
+            data = resp.json()
+            if "download_uri" in data:
+                return data
+            print(f"Attempt {attempt + 1}: Missing 'download_uri' in payload: {str(data)[:300]}")
+        else:
+            print(f"Attempt {attempt + 1}: Scryfall returned HTTP {resp.status_code}: {resp.text[:200]}")
+
+        if attempt < max_retries - 1:
+            time.sleep(5 * (attempt + 1))
+
+    status = last_resp.status_code if last_resp is not None else "unknown"
+    body = last_resp.text[:300] if last_resp is not None else "no response"
+    raise RuntimeError(f"Failed to get valid Scryfall bulk-data info (HTTP {status}): {body}")
+
+
+def get_top_priced_cards(limit=15, min_usd=5.0):
+    bulk_info = fetch_bulk_data_info()
     download_url = bulk_info["download_uri"]
-    cards = requests.get(download_url, timeout=120).json()
+
+    cards_resp = requests.get(download_url, headers=SCRYFALL_HEADERS, timeout=120)
+    cards_resp.raise_for_status()
+    cards = cards_resp.json()
 
     priced = []
     for c in cards:
@@ -34,16 +67,19 @@ def get_top_priced_cards(limit=15):
         if usd:
             try:
                 val = float(usd)
-                if val >= 5.0:
-                    priced.append({
-                        "name": c.get("name"),
-                        "set": c.get("set_name"),
-                        "usd": val,
-                        "legal_standard": c.get("legalities", {}).get("standard", "unknown"),
-                        "legal_commander": c.get("legalities", {}).get("commander", "unknown"),
-                    })
-            except ValueError:
-                pass
+                if val >= min_usd:
+                    legalities = c.get("legalities", {})
+                    priced.append(
+                        {
+                            "name": c.get("name", "Unknown Card"),
+                            "set": c.get("set_name", "Unknown Set"),
+                            "usd": val,
+                            "legal_standard": legalities.get("standard", "unknown"),
+                            "legal_commander": legalities.get("commander", "unknown"),
+                        }
+                    )
+            except (ValueError, TypeError):
+                continue
 
     priced.sort(key=lambda x: x["usd"], reverse=True)
     return priced[:limit]
@@ -86,7 +122,7 @@ def build_html_post(cards, date_str):
 
 def main():
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    cards = get_top_priced_cards(limit=15)
+    cards = get_top_priced_cards(limit=15, min_usd=5.0)
     html_content = build_html_post(cards, today)
 
     service = get_blogger_service()
