@@ -1,15 +1,23 @@
-name: Twice-Daily Blogger MTG Post
+name: TCGnify Intelligent Publisher
 
 on:
   schedule:
-    - cron: "0 8 * * *"   # Post 1: Daily at 08:00 UTC
-    - cron: "0 18 * * *"  # Post 2: Daily at 18:00 UTC
+    - cron: "0 7 * * *"   # Morning movers
+    - cron: "0 13 * * 1"   # Weekly report (Monday)
+    - cron: "0 13 * * 3"   # Card analysis (Wednesday)
+    - cron: "0 19 * * *"   # Evening foil movers
   workflow_dispatch:
     inputs:
       dry_run:
-        description: "Save HTML preview locally without publishing to Blogger"
+        description: "Write HTML locally without publishing"
         required: false
         default: "false"
+      slot:
+        description: "morning or evening"
+        required: false
+      article_type:
+        description: "daily_movers, weekly_report, card_analysis"
+        required: false
 
 permissions:
   contents: write
@@ -18,18 +26,18 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout code
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
       - name: Install dependencies
-        run: pip install google-api-python-client google-auth requests pillow
+        run: pip install -r requirements.txt
 
-      - name: Run MTG Blogger bot
+      - name: Run TCGnify
         env:
           BLOG_ID: ${{ secrets.BLOG_ID }}
           CLIENT_ID: ${{ secrets.CLIENT_ID }}
@@ -37,9 +45,20 @@ jobs:
           REFRESH_TOKEN: ${{ secrets.REFRESH_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           DRY_RUN: ${{ github.event.inputs.dry_run }}
+          SLOT: ${{ github.event.inputs.slot }}
+          ARTICLE_TYPE: ${{ github.event.inputs.article_type }}
         run: |
-          if [ "$DRY_RUN" = "true" ]; then
-            python bot.py --dry-run
-          else
-            python bot.py
-          fi
+          ARGS=""
+          if [ "$DRY_RUN" = "true" ]; then ARGS="$ARGS --dry-run"; fi
+          if [ -n "$SLOT" ]; then ARGS="$ARGS --slot $SLOT"; fi
+          if [ -n "$ARTICLE_TYPE" ]; then ARGS="$ARGS --article-type $ARTICLE_TYPE"; fi
+          python bot.py $ARGS
+
+      - name: Commit snapshots
+        if: success() && github.event.inputs.dry_run != 'true'
+        run: |
+          git config user.name "tcgnify-bot"
+          git config user.email "bot@tcgnify.local"
+          git add data/ thumbnails/
+          git diff --quiet && git diff --staged --quiet || git commit -m "Update snapshots and thumbnails $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git push
