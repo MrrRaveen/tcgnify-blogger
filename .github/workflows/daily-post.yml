@@ -17,8 +17,8 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Install dependencies
-        run: pip install google-api-python-client google-auth requests
+     - name: Install dependencies
+          run: pip install google-api-python-client google-auth requests pillow
 
       - name: Run Blogger bot
         env:
