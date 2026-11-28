@@ -1613,13 +1613,13 @@
     "changes_7d": [],
     "dropped_cards": [],
     "gainers": [],
-    "has_prev": false,
+    "has_prev": true,
     "legality_changes": [],
     "losers": [],
     "new_entries": [],
-    "prev_date": null
+    "prev_date": "2026-11-28"
   },
   "format": "standard",
-  "generated_at": "2026-11-28T10:43:09.128283Z",
+  "generated_at": "2026-11-28T10:48:24.263605Z",
   "slot": "morning"
 }
