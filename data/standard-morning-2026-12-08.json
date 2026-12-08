@@ -3165,9 +3165,7 @@
         "snapshot_date": "2026-12-01"
       }
     ],
-    "dropped_cards": [
-      "Lightning, Army of One"
-    ],
+    "dropped_cards": [],
     "gainers": [
       {
         "curr": 19.43,
@@ -3338,12 +3336,10 @@
         "snapshot_date": "2026-12-01"
       }
     ],
-    "new_entries": [
-      "Crystalline Entity"
-    ],
-    "prev_date": "2026-12-07"
+    "new_entries": [],
+    "prev_date": "2026-12-08"
   },
   "format": "standard",
-  "generated_at": "2026-12-08T02:42:19.407615Z",
+  "generated_at": "2026-12-08T06:21:45.212215Z",
   "slot": "morning"
 }
