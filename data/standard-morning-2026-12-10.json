@@ -3149,10 +3149,7 @@
         "snapshot_date": "2026-12-03"
       }
     ],
-    "dropped_cards": [
-      "Dr. Beverly Crusher",
-      "The Skullspore Nexus"
-    ],
+    "dropped_cards": [],
     "gainers": [
       {
         "curr": 31.98,
@@ -3323,13 +3320,10 @@
         "snapshot_date": "2026-12-03"
       }
     ],
-    "new_entries": [
-      "Captain Kathryn Janeway",
-      "Gloomlake Verge"
-    ],
-    "prev_date": "2026-12-09"
+    "new_entries": [],
+    "prev_date": "2026-12-10"
   },
   "format": "standard",
-  "generated_at": "2026-12-10T03:59:21.605033Z",
+  "generated_at": "2026-12-10T08:03:14.065739Z",
   "slot": "morning"
 }
