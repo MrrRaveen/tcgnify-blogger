@@ -3189,9 +3189,7 @@
         "snapshot_date": "2026-12-10"
       }
     ],
-    "dropped_cards": [
-      "The Skullspore Nexus"
-    ],
+    "dropped_cards": [],
     "gainers": [
       {
         "curr": 16.99,
@@ -3362,12 +3360,10 @@
         "snapshot_date": "2026-12-10"
       }
     ],
-    "new_entries": [
-      "Byrke, Long Ear of the Law"
-    ],
-    "prev_date": "2026-12-16"
+    "new_entries": [],
+    "prev_date": "2026-12-17"
   },
   "format": "standard",
-  "generated_at": "2026-12-17T14:03:25.944323Z",
+  "generated_at": "2026-12-17T22:39:40.394768Z",
   "slot": "evening"
 }
