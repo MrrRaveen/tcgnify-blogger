@@ -3165,10 +3165,7 @@
         "snapshot_date": "2026-12-13"
       }
     ],
-    "dropped_cards": [
-      "Gloomlake Verge",
-      "Ultron, Artificial Malevolence"
-    ],
+    "dropped_cards": [],
     "gainers": [
       {
         "curr": 18.14,
@@ -3339,13 +3336,10 @@
         "snapshot_date": "2026-12-13"
       }
     ],
-    "new_entries": [
-      "King T'Challa // Black Panther, Hope Enduring",
-      "Norman Osborn // Green Goblin"
-    ],
-    "prev_date": "2026-12-19"
+    "new_entries": [],
+    "prev_date": "2026-12-20"
   },
   "format": "standard",
-  "generated_at": "2026-12-20T13:07:01.176365Z",
+  "generated_at": "2026-12-20T22:07:38.585094Z",
   "slot": "evening"
 }
