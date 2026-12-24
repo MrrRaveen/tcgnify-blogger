@@ -3181,9 +3181,7 @@
         "snapshot_date": "2026-12-17"
       }
     ],
-    "dropped_cards": [
-      "Shang-Chi, Master of Kung Fu"
-    ],
+    "dropped_cards": [],
     "gainers": [
       {
         "curr": 27.24,
@@ -3354,12 +3352,10 @@
         "snapshot_date": "2026-12-17"
       }
     ],
-    "new_entries": [
-      "The Wind Crystal"
-    ],
-    "prev_date": "2026-12-23"
+    "new_entries": [],
+    "prev_date": "2026-12-24"
   },
   "format": "standard",
-  "generated_at": "2026-12-24T14:43:59.006901Z",
+  "generated_at": "2026-12-24T23:21:24.903709Z",
   "slot": "evening"
 }
