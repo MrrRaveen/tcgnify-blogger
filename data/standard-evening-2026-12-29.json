@@ -1,0 +1,4162 @@
+{
+  "article": {
+    "title": "MTG Standard Foil Price Movers: Tezzeret, Cruel Captain Gains 23.8%",
+    "type": "daily_movers"
+  },
+  "cards": [
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/1/9/1982f910-a9bd-4e94-a187-84381b22aacc.jpg?1783905342",
+      "commander_label": "Legal",
+      "id": "1982f910-a9bd-4e94-a187-84381b22aacc",
+      "modern_label": "Legal",
+      "name": "The Soul Stone",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/spm/66/the-soul-stone?utm_source=api",
+      "set": "Marvel's Spider-Man",
+      "set_code": "SPM",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Artifact \u2014 Infinity Stone",
+      "usd": 92.55,
+      "usd_foil": 108.31
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/3/7/374d7383-a1a7-4eea-91f7-290180e14cc9.jpg?1783906560",
+      "commander_label": "Legal",
+      "id": "374d7383-a1a7-4eea-91f7-290180e14cc9",
+      "modern_label": "Legal",
+      "name": "Buster Sword",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/fin/255/buster-sword?utm_source=api",
+      "set": "Final Fantasy",
+      "set_code": "FIN",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Artifact \u2014 Equipment",
+      "usd": 55.49,
+      "usd_foil": 57.57
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/8/7/87f1e69a-6d74-4982-afda-82613637799a.jpg?1783902972",
+      "commander_label": "Legal",
+      "id": "87f1e69a-6d74-4982-afda-82613637799a",
+      "modern_label": "Legal",
+      "name": "The Mind Stone",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/msh/21/the-mind-stone?utm_source=api",
+      "set": "Marvel Super Heroes",
+      "set_code": "MSH",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Artifact \u2014 Infinity Stone",
+      "usd": 54.1,
+      "usd_foil": 84.7
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/0/f/0ff7858d-f18d-4e5a-9467-ebef3ef53ac1.jpg?1783913693",
+      "commander_label": "Legal",
+      "id": "0ff7858d-f18d-4e5a-9467-ebef3ef53ac1",
+      "modern_label": "Legal",
+      "name": "Roaming Throne",
+      "rarity": "rare",
+      "scryfall_uri": "https://scryfall.com/card/lci/344/roaming-throne?utm_source=api",
+      "set": "The Lost Caverns of Ixalan",
+      "set_code": "LCI",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Artifact Creature \u2014 Golem",
+      "usd": 53.57,
+      "usd_foil": 57.18
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/7/6/76b039c5-e0a1-410a-954b-52f304e31f7f.jpg?1792508419",
+      "commander_label": "Legal",
+      "id": "76b039c5-e0a1-410a-954b-52f304e31f7f",
+      "modern_label": "Legal",
+      "name": "Deep Space 9",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/trk/263/deep-space-9?utm_source=api",
+      "set": "Star Trek",
+      "set_code": "TRK",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Artifact \u2014 Spacecraft",
+      "usd": 50.9,
+      "usd_foil": 56.31
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/3/8/38455aba-58d4-4f4c-96b8-fed5faad7ee7.jpg?1783906909",
+      "commander_label": "Legal",
+      "id": "38455aba-58d4-4f4c-96b8-fed5faad7ee7",
+      "modern_label": "Legal",
+      "name": "Elspeth, Storm Slayer",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/ptdm/11s/elspeth-storm-slayer?utm_source=api",
+      "set": "Tarkir: Dragonstorm Promos",
+      "set_code": "PTDM",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Planeswalker \u2014 Elspeth",
+      "usd": null,
+      "usd_foil": 49.17
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/3/a/3aad15a2-8a1b-4460-9b06-e85863081878.jpg?1783913719",
+      "commander_label": "Legal",
+      "id": "3aad15a2-8a1b-4460-9b06-e85863081878",
+      "modern_label": "Legal",
+      "name": "Cavern of Souls",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/lci/269/cavern-of-souls?utm_source=api",
+      "set": "The Lost Caverns of Ixalan",
+      "set_code": "LCI",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Land",
+      "usd": 47.82,
+      "usd_foil": 56.88
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/3/f/3ff26cbe-eb5d-444b-9de2-51dd85d0a492.jpg?1783904326",
+      "commander_label": "Legal",
+      "id": "3ff26cbe-eb5d-444b-9de2-51dd85d0a492",
+      "modern_label": "Legal",
+      "name": "Vaultborn Tyrant",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/pbig/20p/vaultborn-tyrant?utm_source=api",
+      "set": "The Big Score Promos",
+      "set_code": "PBIG",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Creature \u2014 Dinosaur",
+      "usd": 41.79,
+      "usd_foil": 39.9
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/9/4/940b3aa3-0f57-4b44-8ccb-60229c8cc72d.jpg?1783905802",
+      "commander_label": "Legal",
+      "id": "940b3aa3-0f57-4b44-8ccb-60229c8cc72d",
+      "modern_label": "Legal",
+      "name": "Bloodthirsty Conqueror",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/pfdn/58p/bloodthirsty-conqueror?utm_source=api",
+      "set": "Foundations Promos",
+      "set_code": "PFDN",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Creature \u2014 Vampire Knight",
+      "usd": 41.15,
+      "usd_foil": 41.31
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/c/b/cb1bbd0b-a05a-4a6e-83d3-4bd067b7ef3a.jpg?1783914821",
+      "commander_label": "Legal",
+      "id": "cb1bbd0b-a05a-4a6e-83d3-4bd067b7ef3a",
+      "modern_label": "Legal",
+      "name": "Agatha's Soul Cauldron",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/pwoe/242p/agathas-soul-cauldron?utm_source=api",
+      "set": "Wilds of Eldraine Promos",
+      "set_code": "PWOE",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Artifact",
+      "usd": 39.67,
+      "usd_foil": 45.3
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/2/0/20bb8c55-4b0b-425f-8201-b54fa2fdde86.jpg?1788329228",
+      "commander_label": "Legal",
+      "id": "20bb8c55-4b0b-425f-8201-b54fa2fdde86",
+      "modern_label": "Legal",
+      "name": "The Theorist, Jace Beleren",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/fra/43/the-theorist-jace-beleren?utm_source=api",
+      "set": "Reality Fracture",
+      "set_code": "FRA",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Planeswalker \u2014 Jace",
+      "usd": 39.16,
+      "usd_foil": 43.9
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/6/4/64a5d494-efa1-446b-bebe-2ad36e154376.jpg?1783907421",
+      "commander_label": "Legal",
+      "id": "64a5d494-efa1-446b-bebe-2ad36e154376",
+      "modern_label": "Legal",
+      "name": "Ugin, Eye of the Storms",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/tdm/1/ugin-eye-of-the-storms?utm_source=api",
+      "set": "Tarkir: Dragonstorm",
+      "set_code": "TDM",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Planeswalker \u2014 Ugin",
+      "usd": 38.93,
+      "usd_foil": 45.32
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/c/e/cecdb092-7af2-4c53-be47-f6573fcb2f7d.jpg?1783905731",
+      "commander_label": "Legal",
+      "id": "cecdb092-7af2-4c53-be47-f6573fcb2f7d",
+      "modern_label": "Legal",
+      "name": "Ouroboroid",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/peoe/201p/ouroboroid?utm_source=api",
+      "set": "Edge of Eternities Promos",
+      "set_code": "PEOE",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Creature \u2014 Plant Wurm",
+      "usd": 37.93,
+      "usd_foil": 40.21
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/3/b/3b087bd4-bbb7-4963-bdb6-0a700ff19a04.jpg?1785496942",
+      "commander_label": "Legal",
+      "id": "3b087bd4-bbb7-4963-bdb6-0a700ff19a04",
+      "modern_label": "Legal",
+      "name": "Gleaming Splendor",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/hob/15/gleaming-splendor?utm_source=api",
+      "set": "The Hobbit",
+      "set_code": "HOB",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Enchantment",
+      "usd": 36.81,
+      "usd_foil": 39.43
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/e/8/e87dff94-71ed-469e-a10e-3ddfbd4a8bec.jpg?1783913706",
+      "commander_label": "Legal",
+      "id": "e87dff94-71ed-469e-a10e-3ddfbd4a8bec",
+      "modern_label": "Legal",
+      "name": "Ojer Taq, Deepest Foundation // Temple of Civilization",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/lci/314/ojer-taq-deepest-foundation-temple-of-civilization?utm_source=api",
+      "set": "The Lost Caverns of Ixalan",
+      "set_code": "LCI",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Creature \u2014 God // Land",
+      "usd": 35.9,
+      "usd_foil": 40.35
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/1/2/120be808-ff3b-4fca-96a1-4db6b9825856.jpg?1783905977",
+      "commander_label": "Legal",
+      "id": "120be808-ff3b-4fca-96a1-4db6b9825856",
+      "modern_label": "Legal",
+      "name": "Quantum Riddler",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/eoe/72/quantum-riddler?utm_source=api",
+      "set": "Edge of Eternities",
+      "set_code": "EOE",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Creature \u2014 Sphinx",
+      "usd": 35.77,
+      "usd_foil": 39.25
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/e/e/eed14b5f-c23b-4651-9c58-28a88feb3641.jpg?1783912719",
+      "commander_label": "Legal",
+      "id": "eed14b5f-c23b-4651-9c58-28a88feb3641",
+      "modern_label": "Legal",
+      "name": "Delney, Streetwise Lookout",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/pmkm/12p/delney-streetwise-lookout?utm_source=api",
+      "set": "Murders at Karlov Manor Promos",
+      "set_code": "PMKM",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Creature \u2014 Human Scout",
+      "usd": 35.38,
+      "usd_foil": 35.4
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/8/8/882de3fc-f84b-4b73-8f63-fce189c85ee8.jpg?1783913550",
+      "commander_label": "Legal",
+      "id": "882de3fc-f84b-4b73-8f63-fce189c85ee8",
+      "modern_label": "Legal",
+      "name": "Bloodletter of Aclazotz",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/plci/92p/bloodletter-of-aclazotz?utm_source=api",
+      "set": "The Lost Caverns of Ixalan Promos",
+      "set_code": "PLCI",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Creature \u2014 Vampire Demon",
+      "usd": 34.44,
+      "usd_foil": 38.04
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/b/5/b50fd7cb-b21c-46ee-bf2a-2c187088baf2.jpg?1783913525",
+      "commander_label": "Legal",
+      "id": "b50fd7cb-b21c-46ee-bf2a-2c187088baf2",
+      "modern_label": "Legal",
+      "name": "Ghalta, Stampede Tyrant",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/plci/185p/ghalta-stampede-tyrant?utm_source=api",
+      "set": "The Lost Caverns of Ixalan Promos",
+      "set_code": "PLCI",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Creature \u2014 Elder Dinosaur",
+      "usd": 34.31,
+      "usd_foil": 36.83
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/8/5/85eaf5e7-77dc-4842-a70c-ce4ac7f724df.jpg?1783906617",
+      "commander_label": "Legal",
+      "id": "85eaf5e7-77dc-4842-a70c-ce4ac7f724df",
+      "modern_label": "Legal",
+      "name": "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/fin/115/sephiroth-fabled-soldier-sephiroth-one-winged-angel?utm_source=api",
+      "set": "Final Fantasy",
+      "set_code": "FIN",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Creature \u2014 Human Avatar Soldier // Legendary Creature \u2014 Angel Nightmare Avatar",
+      "usd": 33.64,
+      "usd_foil": 35.79
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/8/c/8c2d6fde-5c3b-48c3-828c-832f00570824.jpg?1783904178",
+      "commander_label": "Legal",
+      "id": "8c2d6fde-5c3b-48c3-828c-832f00570824",
+      "modern_label": "Legal",
+      "name": "Doubling Season",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/pza/11/doubling-season?utm_source=api",
+      "set": "Teenage Mutant Ninja Turtles Source Material",
+      "set_code": "PZA",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Enchantment",
+      "usd": 32.35,
+      "usd_foil": 34.58
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/e/2/e20da6b5-1057-4a28-9e85-07de714e262f.jpg?1783904979",
+      "commander_label": "Legal",
+      "id": "e20da6b5-1057-4a28-9e85-07de714e262f",
+      "modern_label": "Legal",
+      "name": "Wan Shi Tong, Librarian",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/tla/78/wan-shi-tong-librarian?utm_source=api",
+      "set": "Avatar: The Last Airbender",
+      "set_code": "TLA",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Creature \u2014 Bird Spirit",
+      "usd": 32.16,
+      "usd_foil": 35.4
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/5/c/5c7a4e18-04a1-49f1-ad73-c93f9d0c9b11.jpg?1783909810",
+      "commander_label": "Legal",
+      "id": "5c7a4e18-04a1-49f1-ad73-c93f9d0c9b11",
+      "modern_label": "Legal",
+      "name": "Lumra, Bellow of the Woods",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/pblb/183p/lumra-bellow-of-the-woods?utm_source=api",
+      "set": "Bloomburrow Promos",
+      "set_code": "PBLB",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Creature \u2014 Elemental Bear",
+      "usd": 30.4,
+      "usd_foil": 29.87
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/8/8/88d36c32-d6f9-46e4-9cc8-08e6c0ff05d2.jpg?1783904066",
+      "commander_label": "Legal",
+      "id": "88d36c32-d6f9-46e4-9cc8-08e6c0ff05d2",
+      "modern_label": "Legal",
+      "name": "Krang, Utrom Warlord",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/tmt/175/krang-utrom-warlord?utm_source=api",
+      "set": "Teenage Mutant Ninja Turtles",
+      "set_code": "TMT",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Artifact Creature \u2014 Utrom Robot",
+      "usd": 30.32,
+      "usd_foil": 30.52
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/2/4/24a14ac5-0b7e-4441-9963-782a7cda3f4a.jpg?1783904915",
+      "commander_label": "Legal",
+      "id": "24a14ac5-0b7e-4441-9963-782a7cda3f4a",
+      "modern_label": "Legal",
+      "name": "The Walls of Ba Sing Se",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/tla/261/the-walls-of-ba-sing-se?utm_source=api",
+      "set": "Avatar: The Last Airbender",
+      "set_code": "TLA",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Artifact Creature \u2014 Wall",
+      "usd": 30.21,
+      "usd_foil": 29.44
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/9/5/95318d85-4a08-47ac-a43d-ea83c0bea81c.jpg?1783906656",
+      "commander_label": "Legal",
+      "id": "95318d85-4a08-47ac-a43d-ea83c0bea81c",
+      "modern_label": "Legal",
+      "name": "Summon: Bahamut",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/fin/1/summon:-bahamut?utm_source=api",
+      "set": "Final Fantasy",
+      "set_code": "FIN",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Enchantment Creature \u2014 Saga Dragon",
+      "usd": 30.1,
+      "usd_foil": 33.09
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/d/7/d72fffc5-c9ea-47f0-921c-b47e23a6b2a5.jpg?1783909776",
+      "commander_label": "Legal",
+      "id": "d72fffc5-c9ea-47f0-921c-b47e23a6b2a5",
+      "modern_label": "Legal",
+      "name": "Three Tree City",
+      "rarity": "rare",
+      "scryfall_uri": "https://scryfall.com/card/pblb/260p/three-tree-city?utm_source=api",
+      "set": "Bloomburrow Promos",
+      "set_code": "PBLB",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Land",
+      "usd": 29.7,
+      "usd_foil": 31.34
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/2/f/2febfa1b-5a5e-411a-a7aa-f2ca6ee66f51.jpg?1783903500",
+      "commander_label": "Legal",
+      "id": "2febfa1b-5a5e-411a-a7aa-f2ca6ee66f51",
+      "modern_label": "Legal",
+      "name": "Terror of the Peaks",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/sld/2650/terror-of-the-peaks?utm_source=api",
+      "set": "Secret Lair Drop",
+      "set_code": "SLD",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Creature \u2014 Dragon",
+      "usd": 28.83,
+      "usd_foil": 29.86
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/0/a/0a44bbbf-2c38-4ecb-99a0-b944983f7e51.jpg?1783909343",
+      "commander_label": "Legal",
+      "id": "0a44bbbf-2c38-4ecb-99a0-b944983f7e51",
+      "modern_label": "Legal",
+      "name": "Valgavoth, Terror Eater",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/pdsk/120p/valgavoth-terror-eater?utm_source=api",
+      "set": "Duskmourn: House of Horror Promos",
+      "set_code": "PDSK",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Creature \u2014 Elder Demon",
+      "usd": 27.58,
+      "usd_foil": 23.81
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/1/d/1d2750d1-ca70-4a36-bff3-bc95faf2f58b.jpg?1783905734",
+      "commander_label": "Legal",
+      "id": "1d2750d1-ca70-4a36-bff3-bc95faf2f58b",
+      "modern_label": "Legal",
+      "name": "Icetill Explorer",
+      "rarity": "rare",
+      "scryfall_uri": "https://scryfall.com/card/peoe/192p/icetill-explorer?utm_source=api",
+      "set": "Edge of Eternities Promos",
+      "set_code": "PEOE",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Creature \u2014 Insect Scout",
+      "usd": 26.51,
+      "usd_foil": 23.82
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/a/a/aa72c2fd-53dd-4a34-95e1-89e2b2d2ac72.jpg?1783905802",
+      "commander_label": "Legal",
+      "id": "aa72c2fd-53dd-4a34-95e1-89e2b2d2ac72",
+      "modern_label": "Legal",
+      "name": "Twinflame Tyrant",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/pfdn/97p/twinflame-tyrant?utm_source=api",
+      "set": "Foundations Promos",
+      "set_code": "PFDN",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Creature \u2014 Dragon",
+      "usd": 25.39,
+      "usd_foil": 25.12
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/0/2/02e8e540-8aa3-4e6a-9a11-c3949cab5f0f.jpg?1783906001",
+      "commander_label": "Legal",
+      "id": "02e8e540-8aa3-4e6a-9a11-c3949cab5f0f",
+      "modern_label": "Legal",
+      "name": "Tezzeret, Cruel Captain",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/eoe/2/tezzeret-cruel-captain?utm_source=api",
+      "set": "Edge of Eternities",
+      "set_code": "EOE",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Planeswalker \u2014 Tezzeret",
+      "usd": 24.86,
+      "usd_foil": 29.64
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/2/7/2750bee4-7dfa-4128-989c-5f81af1b322a.jpg?1783925151",
+      "commander_label": "Legal",
+      "id": "2750bee4-7dfa-4128-989c-5f81af1b322a",
+      "modern_label": "Legal",
+      "name": "Craterhoof Behemoth",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/sld/375/craterhoof-behemoth?utm_source=api",
+      "set": "Secret Lair Drop",
+      "set_code": "SLD",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Creature \u2014 Beast",
+      "usd": 24.81,
+      "usd_foil": 25.29
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/e/6/e6702f47-cb5c-46fc-a611-f2194ec5c851.jpg?1783905778",
+      "commander_label": "Legal",
+      "id": "e6702f47-cb5c-46fc-a611-f2194ec5c851",
+      "modern_label": "Legal",
+      "name": "Exalted Sunborn",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/peoe/15p/exalted-sunborn?utm_source=api",
+      "set": "Edge of Eternities Promos",
+      "set_code": "PEOE",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Creature \u2014 Angel Wizard",
+      "usd": 24.15,
+      "usd_foil": 22.71
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/2/c/2cf7e8a3-fad7-413d-b17c-7519a9cf5fb5.jpg?1783906652",
+      "commander_label": "Legal",
+      "id": "2cf7e8a3-fad7-413d-b17c-7519a9cf5fb5",
+      "modern_label": "Legal",
+      "name": "Cloud, Midgar Mercenary",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/fin/10/cloud-midgar-mercenary?utm_source=api",
+      "set": "Final Fantasy",
+      "set_code": "FIN",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Creature \u2014 Human Soldier Mercenary",
+      "usd": 24.14,
+      "usd_foil": 24.49
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/1/4/145f10ab-b41b-4213-b75f-522aafe940fb.jpg?1783904303",
+      "commander_label": "Legal",
+      "id": "145f10ab-b41b-4213-b75f-522aafe940fb",
+      "modern_label": "Legal",
+      "name": "Hexing Squelcher",
+      "rarity": "rare",
+      "scryfall_uri": "https://scryfall.com/card/pecl/145p/hexing-squelcher?utm_source=api",
+      "set": "Lorwyn Eclipsed Promos",
+      "set_code": "PECL",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Creature \u2014 Goblin Sorcerer",
+      "usd": 23.96,
+      "usd_foil": 26.07
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/c/2/c201946b-0746-4f8b-bd7b-84dc0fa60395.jpg?1783903319",
+      "commander_label": "Legal",
+      "id": "c201946b-0746-4f8b-bd7b-84dc0fa60395",
+      "modern_label": "Legal",
+      "name": "Simulacrum Synthesizer",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/mar/61/simulacrum-synthesizer?utm_source=api",
+      "set": "Marvel Universe",
+      "set_code": "MAR",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Artifact",
+      "usd": 23.96,
+      "usd_foil": 24.45
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/5/1/5140d5d0-15ad-45b2-8ae8-aa53b1cd8132.jpg?1783913707",
+      "commander_label": "Legal",
+      "id": "5140d5d0-15ad-45b2-8ae8-aa53b1cd8132",
+      "modern_label": "Legal",
+      "name": "Ojer Axonil, Deepest Might // Temple of Power",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/lci/317/ojer-axonil-deepest-might-temple-of-power?utm_source=api",
+      "set": "The Lost Caverns of Ixalan",
+      "set_code": "LCI",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Creature \u2014 God // Land",
+      "usd": 23.93,
+      "usd_foil": 33.98
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/2/b/2b6471ba-b724-42d8-8db5-a719b4f79dd6.jpg?1783904279",
+      "commander_label": "Legal",
+      "id": "2b6471ba-b724-42d8-8db5-a719b4f79dd6",
+      "modern_label": "Legal",
+      "name": "Chronicle of Victory",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/pecl/253p/chronicle-of-victory?utm_source=api",
+      "set": "Lorwyn Eclipsed Promos",
+      "set_code": "PECL",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Artifact",
+      "usd": 22.84,
+      "usd_foil": 24.02
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/2/5/2573e694-eaa0-42ca-b470-2ab507cbcec1.jpg?1783904461",
+      "commander_label": "Legal",
+      "id": "2573e694-eaa0-42ca-b470-2ab507cbcec1",
+      "modern_label": "Legal",
+      "name": "Moonshadow",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/ecl/110/moonshadow?utm_source=api",
+      "set": "Lorwyn Eclipsed",
+      "set_code": "ECL",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Creature \u2014 Elemental",
+      "usd": 21.84,
+      "usd_foil": 25.24
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/7/c/7c801275-226e-43a0-8440-cfe8ef717b03.jpg?1783904324",
+      "commander_label": "Legal",
+      "id": "7c801275-226e-43a0-8440-cfe8ef717b03",
+      "modern_label": "Legal",
+      "name": "Sword of Wealth and Power",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/pbig/26p/sword-of-wealth-and-power?utm_source=api",
+      "set": "The Big Score Promos",
+      "set_code": "PBIG",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Artifact \u2014 Equipment",
+      "usd": 20.96,
+      "usd_foil": 24.65
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/9/8/9845bd74-326f-4506-87f9-ead7d2fa6cfa.jpg?1792507751",
+      "commander_label": "Legal",
+      "id": "9845bd74-326f-4506-87f9-ead7d2fa6cfa",
+      "modern_label": "Legal",
+      "name": "Bristly Bill, Spine Sower",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/sds/15/bristly-bill-spine-sower?utm_source=api",
+      "set": "Stardates",
+      "set_code": "SDS",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Creature \u2014 Plant Druid",
+      "usd": 20.11,
+      "usd_foil": 21.71
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/a/e/aed8a937-577f-4841-9eb3-44ac3aad0654.jpg?1783904348",
+      "commander_label": "Legal",
+      "id": "aed8a937-577f-4841-9eb3-44ac3aad0654",
+      "modern_label": "Legal",
+      "name": "Sire of Seven Deaths",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/pfdn/1p/sire-of-seven-deaths?utm_source=api",
+      "set": "Foundations Promos",
+      "set_code": "PFDN",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Creature \u2014 Eldrazi",
+      "usd": 19.78,
+      "usd_foil": 22.14
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/a/1/a188d4d7-3afd-49f4-aa7a-d3fbefdacd00.jpg?1783914881",
+      "commander_label": "Legal",
+      "id": "a188d4d7-3afd-49f4-aa7a-d3fbefdacd00",
+      "modern_label": "Legal",
+      "name": "Beseech the Mirror",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/pwoe/82p/beseech-the-mirror?utm_source=api",
+      "set": "Wilds of Eldraine Promos",
+      "set_code": "PWOE",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Sorcery",
+      "usd": 19.77,
+      "usd_foil": 20.56
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/6/a/6a5d8fad-2ffd-4645-8c49-907999b6cecf.jpg?1783902784",
+      "commander_label": "Legal",
+      "id": "6a5d8fad-2ffd-4645-8c49-907999b6cecf",
+      "modern_label": "Legal",
+      "name": "Smaug the Magnificent",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/hob/110/smaug-the-magnificent?utm_source=api",
+      "set": "The Hobbit",
+      "set_code": "HOB",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Creature \u2014 Dragon",
+      "usd": 19.62,
+      "usd_foil": 25.69
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/3/7/37a497b8-e908-4ddc-996e-a8470df72afb.jpg?1783904099",
+      "commander_label": "Legal",
+      "id": "37a497b8-e908-4ddc-996e-a8470df72afb",
+      "modern_label": "Legal",
+      "name": "Super Shredder",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/tmt/83/super-shredder?utm_source=api",
+      "set": "Teenage Mutant Ninja Turtles",
+      "set_code": "TMT",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Creature \u2014 Mutant Ninja Human",
+      "usd": 19.33,
+      "usd_foil": 22.5
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/2/4/2462df62-fc35-47ed-9571-40452074dc6d.jpg?1783906576",
+      "commander_label": "Legal",
+      "id": "2462df62-fc35-47ed-9571-40452074dc6d",
+      "modern_label": "Legal",
+      "name": "Traveling Chocobo",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/fin/210/traveling-chocobo?utm_source=api",
+      "set": "Final Fantasy",
+      "set_code": "FIN",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Creature \u2014 Bird",
+      "usd": 19.19,
+      "usd_foil": 20.17
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/c/9/c977fb5f-4436-41d0-af68-93b6d05897e5.jpg?1784376948",
+      "commander_label": "Legal",
+      "id": "c977fb5f-4436-41d0-af68-93b6d05897e5",
+      "modern_label": "Legal",
+      "name": "The Queen of Dale",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/hob/24/the-queen-of-dale?utm_source=api",
+      "set": "The Hobbit",
+      "set_code": "HOB",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Creature \u2014 Human Noble",
+      "usd": 19.16,
+      "usd_foil": 20.45
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/7/3/73b30f74-061c-4e64-be5c-bcfb9f0650c3.jpg?1783905692",
+      "commander_label": "Legal",
+      "id": "73b30f74-061c-4e64-be5c-bcfb9f0650c3",
+      "modern_label": "Legal",
+      "name": "Uthros, Titanic Godcore",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/peoe/260p/uthros-titanic-godcore?utm_source=api",
+      "set": "Edge of Eternities Promos",
+      "set_code": "PEOE",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Land \u2014 Planet",
+      "usd": 19.02,
+      "usd_foil": 15.64
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/4/f/4f67aa6c-6dce-47f7-9a8e-b8970b3c121e.jpg?1783906905",
+      "commander_label": "Legal",
+      "id": "4f67aa6c-6dce-47f7-9a8e-b8970b3c121e",
+      "modern_label": "Legal",
+      "name": "Voice of Victory",
+      "rarity": "rare",
+      "scryfall_uri": "https://scryfall.com/card/ptdm/33p/voice-of-victory?utm_source=api",
+      "set": "Tarkir: Dragonstorm Promos",
+      "set_code": "PTDM",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Creature \u2014 Human Bard",
+      "usd": 18.61,
+      "usd_foil": 19.7
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/2/7/27083f9c-25c0-4f32-947a-08b976d0b06c.jpg?1783903943",
+      "commander_label": "Legal",
+      "id": "27083f9c-25c0-4f32-947a-08b976d0b06c",
+      "modern_label": "Legal",
+      "name": "Generous Plunderer",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/pbig/11p/generous-plunderer?utm_source=api",
+      "set": "The Big Score Promos",
+      "set_code": "PBIG",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Creature \u2014 Human Rogue",
+      "usd": 18.59,
+      "usd_foil": 17.84
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/b/e/be22ede2-77d4-4596-aba4-d84188d47912.jpg?1783905711",
+      "commander_label": "Legal",
+      "id": "be22ede2-77d4-4596-aba4-d84188d47912",
+      "modern_label": "Legal",
+      "name": "Dawnsire, Sunstar Dreadnought",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/peoe/238p/dawnsire-sunstar-dreadnought?utm_source=api",
+      "set": "Edge of Eternities Promos",
+      "set_code": "PEOE",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Artifact \u2014 Spacecraft",
+      "usd": 18.37,
+      "usd_foil": 19.28
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/6/a/6a17d68d-6dd8-4d4c-a959-6bbf3760d8ac.jpg?1794019363",
+      "commander_label": "Legal",
+      "id": "6a17d68d-6dd8-4d4c-a959-6bbf3760d8ac",
+      "modern_label": "Legal",
+      "name": "Bria, Riptide Rogue",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/plst/BLB-379/bria-riptide-rogue?utm_source=api",
+      "set": "The List",
+      "set_code": "PLST",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Creature \u2014 Otter Rogue",
+      "usd": 17.99,
+      "usd_foil": null
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/4/0/40a5d9db-6105-4d16-9605-90c3b5324c72.jpg?1783905702",
+      "commander_label": "Legal",
+      "id": "40a5d9db-6105-4d16-9605-90c3b5324c72",
+      "modern_label": "Legal",
+      "name": "Evendo, Waking Haven",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/peoe/253p/evendo-waking-haven?utm_source=api",
+      "set": "Edge of Eternities Promos",
+      "set_code": "PEOE",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Land \u2014 Planet",
+      "usd": 17.99,
+      "usd_foil": 19.08
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/e/0/e0c7f566-5351-44e3-a346-b84b0eb10209.jpg?1783902926",
+      "commander_label": "Legal",
+      "id": "e0c7f566-5351-44e3-a346-b84b0eb10209",
+      "modern_label": "Legal",
+      "name": "Mj\u00f6lnir, Hammer of Thor",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/msh/146/mj%C3%B6lnir-hammer-of-thor?utm_source=api",
+      "set": "Marvel Super Heroes",
+      "set_code": "MSH",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Artifact \u2014 Equipment",
+      "usd": 17.98,
+      "usd_foil": 19.18
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/6/7/67e35a40-37dd-436c-b4ac-b17b04508c1f.jpg?1783941102",
+      "commander_label": "Legal",
+      "id": "67e35a40-37dd-436c-b4ac-b17b04508c1f",
+      "modern_label": "Legal",
+      "name": "Grand Abolisher",
+      "rarity": "rare",
+      "scryfall_uri": "https://scryfall.com/card/m12/19/grand-abolisher?utm_source=api",
+      "set": "Magic 2012",
+      "set_code": "M12",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Creature \u2014 Human Cleric",
+      "usd": 17.68,
+      "usd_foil": 46.68
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/2/2/2220ed60-3f8f-4dd2-8319-6a06896a5350.jpg?1783913768",
+      "commander_label": "Legal",
+      "id": "2220ed60-3f8f-4dd2-8319-6a06896a5350",
+      "modern_label": "Legal",
+      "name": "Bonehoard Dracosaur",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/lci/134/bonehoard-dracosaur?utm_source=api",
+      "set": "The Lost Caverns of Ixalan",
+      "set_code": "LCI",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Creature \u2014 Dinosaur Dragon",
+      "usd": 17.27,
+      "usd_foil": 19.63
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/d/1/d19fc127-669e-4264-935a-e5991e6c0964.jpg?1792508192",
+      "commander_label": "Legal",
+      "id": "d19fc127-669e-4264-935a-e5991e6c0964",
+      "modern_label": "Legal",
+      "name": "Mr. Spock, Science Officer",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/trk/74/mr-spock-science-officer?utm_source=api",
+      "set": "Star Trek",
+      "set_code": "TRK",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Creature \u2014 Vulcan Human Scientist",
+      "usd": 17.21,
+      "usd_foil": 25.62
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/4/b/4b9915ae-42c2-4de6-b3be-630b5e16bd06.jpg?1783912627",
+      "commander_label": "Legal",
+      "id": "4b9915ae-42c2-4de6-b3be-630b5e16bd06",
+      "modern_label": "Legal",
+      "name": "Thundering Falls",
+      "rarity": "rare",
+      "scryfall_uri": "https://scryfall.com/card/pmkm/269p/thundering-falls?utm_source=api",
+      "set": "Murders at Karlov Manor Promos",
+      "set_code": "PMKM",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Land \u2014 Island Mountain",
+      "usd": 16.76,
+      "usd_foil": 18.94
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/9/d/9d76a30c-0431-4334-892a-9822dda9671a.jpg?1783909457",
+      "commander_label": "Legal",
+      "id": "9d76a30c-0431-4334-892a-9822dda9671a",
+      "modern_label": "Legal",
+      "name": "Enduring Vitality",
+      "rarity": "rare",
+      "scryfall_uri": "https://scryfall.com/card/dsk/176/enduring-vitality?utm_source=api",
+      "set": "Duskmourn: House of Horror",
+      "set_code": "DSK",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Enchantment Creature \u2014 Elk Glimmer",
+      "usd": 16.39,
+      "usd_foil": 16.88
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/f/c/fc7d1912-7e27-49ef-bd98-375d975a42b0.jpg?1783906546",
+      "commander_label": "Legal",
+      "id": "fc7d1912-7e27-49ef-bd98-375d975a42b0",
+      "modern_label": "Legal",
+      "name": "Starting Town",
+      "rarity": "rare",
+      "scryfall_uri": "https://scryfall.com/card/fin/289/starting-town?utm_source=api",
+      "set": "Final Fantasy",
+      "set_code": "FIN",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Land \u2014 Town",
+      "usd": 16.38,
+      "usd_foil": 21.17
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/e/3/e33f7584-5697-468c-af37-afe775fc4372.jpg?1783909840",
+      "commander_label": "Legal",
+      "id": "e33f7584-5697-468c-af37-afe775fc4372",
+      "modern_label": "Legal",
+      "name": "Maha, Its Feathers Night",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/pblb/100p/maha-its-feathers-night?utm_source=api",
+      "set": "Bloomburrow Promos",
+      "set_code": "PBLB",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Creature \u2014 Elemental Bird",
+      "usd": 16.37,
+      "usd_foil": 17.69
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/0/5/05690d52-06c4-40b1-8360-380418a83250.jpg?1783907850",
+      "commander_label": "Legal",
+      "id": "05690d52-06c4-40b1-8360-380418a83250",
+      "modern_label": "Legal",
+      "name": "The Aetherspark",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/dft/231/the-aetherspark?utm_source=api",
+      "set": "Aetherdrift",
+      "set_code": "DFT",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Artifact Planeswalker \u2014 Equipment",
+      "usd": 16.37,
+      "usd_foil": 23.28
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/d/1/d16af289-c74d-4b1f-a6cf-8aed30fa961c.jpg?1783909347",
+      "commander_label": "Legal",
+      "id": "d16af289-c74d-4b1f-a6cf-8aed30fa961c",
+      "modern_label": "Legal",
+      "name": "Overlord of the Balemurk",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/pdsk/113p/overlord-of-the-balemurk?utm_source=api",
+      "set": "Duskmourn: House of Horror Promos",
+      "set_code": "PDSK",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Enchantment Creature \u2014 Avatar Horror",
+      "usd": 16.36,
+      "usd_foil": 17.92
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/e/5/e58f7310-3fd5-48d5-b6b7-a5d3e1808bbc.jpg?1792508285",
+      "commander_label": "Legal",
+      "id": "e58f7310-3fd5-48d5-b6b7-a5d3e1808bbc",
+      "modern_label": "Legal",
+      "name": "Borg Cube",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/trk/227/borg-cube?utm_source=api",
+      "set": "Star Trek",
+      "set_code": "TRK",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Artifact \u2014 Spacecraft",
+      "usd": 16.33,
+      "usd_foil": 20.13
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/f/6/f6ca59cd-8779-4a84-a54b-e863b79c61f0.jpg?1783912822",
+      "commander_label": "Legal",
+      "id": "f6ca59cd-8779-4a84-a54b-e863b79c61f0",
+      "modern_label": "Legal",
+      "name": "Underground Mortuary",
+      "rarity": "rare",
+      "scryfall_uri": "https://scryfall.com/card/mkm/271/underground-mortuary?utm_source=api",
+      "set": "Murders at Karlov Manor",
+      "set_code": "MKM",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Land \u2014 Swamp Forest",
+      "usd": 15.64,
+      "usd_foil": 17.11
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/9/a/9a446cae-e93c-4574-8ffd-7688f9729a8a.jpg?1788878191",
+      "commander_label": "Legal",
+      "id": "9a446cae-e93c-4574-8ffd-7688f9729a8a",
+      "modern_label": "Legal",
+      "name": "Hexhaven Invigorator",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/fra/106/hexhaven-invigorator?utm_source=api",
+      "set": "Reality Fracture",
+      "set_code": "FRA",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Creature \u2014 Chimera Horror",
+      "usd": 15.27,
+      "usd_foil": 20.72
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/b/d/bd342f8b-9072-487d-8a33-b1bb149f1502.jpg?1793013267",
+      "commander_label": "Legal",
+      "id": "bd342f8b-9072-487d-8a33-b1bb149f1502",
+      "modern_label": "Legal",
+      "name": "Jadzia Dax, Living Legacy",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/trk/204/jadzia-dax-living-legacy?utm_source=api",
+      "set": "Star Trek",
+      "set_code": "TRK",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Creature \u2014 Trill Scientist",
+      "usd": 15.25,
+      "usd_foil": 20.96
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/d/5/d585e218-3dc8-4fbd-8ad2-795fbc9b2155.jpg?1783906588",
+      "commander_label": "Legal",
+      "id": "d585e218-3dc8-4fbd-8ad2-795fbc9b2155",
+      "modern_label": "Legal",
+      "name": "The Earth Crystal",
+      "rarity": "rare",
+      "scryfall_uri": "https://scryfall.com/card/fin/184/the-earth-crystal?utm_source=api",
+      "set": "Final Fantasy",
+      "set_code": "FIN",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Artifact",
+      "usd": 15.24,
+      "usd_foil": 12.75
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/4/0/40a0466d-20bb-4ed5-858d-947fb9144580.jpg?1784036779",
+      "commander_label": "Legal",
+      "id": "40a0466d-20bb-4ed5-858d-947fb9144580",
+      "modern_label": "Legal",
+      "name": "Captain James T. Kirk",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/trk/142/captain-james-t-kirk?utm_source=api",
+      "set": "Star Trek",
+      "set_code": "TRK",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Creature \u2014 Human Officer",
+      "usd": 15.16,
+      "usd_foil": 16.26
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/4/0/408cb5dd-1a79-47a9-98ea-41f3f4502c5e.jpg?1792668404",
+      "commander_label": "Legal",
+      "id": "408cb5dd-1a79-47a9-98ea-41f3f4502c5e",
+      "modern_label": "Legal",
+      "name": "Death Is Irrelevant",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/trk/102/death-is-irrelevant?utm_source=api",
+      "set": "Star Trek",
+      "set_code": "TRK",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Enchantment",
+      "usd": 14.84,
+      "usd_foil": 17.82
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/6/5/652236c2-84ef-45e4-b5fc-ed6170bc3d6c.jpg?1783912824",
+      "commander_label": "Legal",
+      "id": "652236c2-84ef-45e4-b5fc-ed6170bc3d6c",
+      "modern_label": "Legal",
+      "name": "Meticulous Archive",
+      "rarity": "rare",
+      "scryfall_uri": "https://scryfall.com/card/mkm/264/meticulous-archive?utm_source=api",
+      "set": "Murders at Karlov Manor",
+      "set_code": "MKM",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Land \u2014 Plains Island",
+      "usd": 14.55,
+      "usd_foil": 16.53
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/f/5/f5caaf00-93d0-4e46-bde1-a04da9b3e195.jpg?1783904312",
+      "commander_label": "Legal",
+      "id": "f5caaf00-93d0-4e46-bde1-a04da9b3e195",
+      "modern_label": "Legal",
+      "name": "Bitterbloom Bearer",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/pecl/88p/bitterbloom-bearer?utm_source=api",
+      "set": "Lorwyn Eclipsed Promos",
+      "set_code": "PECL",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Creature \u2014 Faerie Rogue",
+      "usd": 14.34,
+      "usd_foil": 17.47
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/b/f/bf5c3883-ca22-4850-9721-d1acb16acbd8.jpg?1783905803",
+      "commander_label": "Legal",
+      "id": "bf5c3883-ca22-4850-9721-d1acb16acbd8",
+      "modern_label": "Legal",
+      "name": "Fomori Vault",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/pbig/29p/fomori-vault?utm_source=api",
+      "set": "The Big Score Promos",
+      "set_code": "PBIG",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Land",
+      "usd": 14.33,
+      "usd_foil": 14.89
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/f/3/f39f2298-4307-4de7-922f-00e10bc3fdc0.jpg?1783904347",
+      "commander_label": "Legal",
+      "id": "f39f2298-4307-4de7-922f-00e10bc3fdc0",
+      "modern_label": "Legal",
+      "name": "Mossborn Hydra",
+      "rarity": "rare",
+      "scryfall_uri": "https://scryfall.com/card/pfdn/107p/mossborn-hydra?utm_source=api",
+      "set": "Foundations Promos",
+      "set_code": "PFDN",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Creature \u2014 Elemental Hydra",
+      "usd": 13.72,
+      "usd_foil": 13.51
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/1/c/1cb952f3-d032-479b-9900-e10855165fda.jpg?1783907595",
+      "commander_label": "Legal",
+      "id": "1cb952f3-d032-479b-9900-e10855165fda",
+      "modern_label": "Legal",
+      "name": "Monument to Endurance",
+      "rarity": "rare",
+      "scryfall_uri": "https://scryfall.com/card/pdft/237p/monument-to-endurance?utm_source=api",
+      "set": "Aetherdrift Promos",
+      "set_code": "PDFT",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Artifact",
+      "usd": 13.69,
+      "usd_foil": 16.08
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/5/2/5260f8ae-805b-4eae-badf-62de0f768867.jpg?1783912824",
+      "commander_label": "Legal",
+      "id": "5260f8ae-805b-4eae-badf-62de0f768867",
+      "modern_label": "Legal",
+      "name": "Hedge Maze",
+      "rarity": "rare",
+      "scryfall_uri": "https://scryfall.com/card/mkm/262/hedge-maze?utm_source=api",
+      "set": "Murders at Karlov Manor",
+      "set_code": "MKM",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Land \u2014 Forest Island",
+      "usd": 13.44,
+      "usd_foil": 13.54
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/5/7/57a93a71-d77c-417f-85d0-cd420f573331.jpg?1783907841",
+      "commander_label": "Legal",
+      "id": "57a93a71-d77c-417f-85d0-cd420f573331",
+      "modern_label": "Legal",
+      "name": "Riverpyre Verge",
+      "rarity": "rare",
+      "scryfall_uri": "https://scryfall.com/card/dft/260/riverpyre-verge?utm_source=api",
+      "set": "Aetherdrift",
+      "set_code": "DFT",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Land",
+      "usd": 13.28,
+      "usd_foil": 14.92
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/4/4/44d23652-077e-4c1f-b640-b284685db911.jpg?1783906644",
+      "commander_label": "Legal",
+      "id": "44d23652-077e-4c1f-b640-b284685db911",
+      "modern_label": "Legal",
+      "name": "Summon: Knights of Round",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/fin/36/summon:-knights-of-round?utm_source=api",
+      "set": "Final Fantasy",
+      "set_code": "FIN",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Enchantment Creature \u2014 Saga Knight",
+      "usd": 13.27,
+      "usd_foil": 15.2
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/2/b/2b5b14a7-1fdd-4efc-b197-cadfa7f7c860.jpg?1783904953",
+      "commander_label": "Legal",
+      "id": "2b5b14a7-1fdd-4efc-b197-cadfa7f7c860",
+      "modern_label": "Legal",
+      "name": "Redirect Lightning",
+      "rarity": "rare",
+      "scryfall_uri": "https://scryfall.com/card/tla/151/redirect-lightning?utm_source=api",
+      "set": "Avatar: The Last Airbender",
+      "set_code": "TLA",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Instant \u2014 Lesson",
+      "usd": 13.18,
+      "usd_foil": 13.21
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/e/f/ef1b78d9-8f09-4d67-ac6b-45204e525b35.jpg?1783908595",
+      "commander_label": "Legal",
+      "id": "ef1b78d9-8f09-4d67-ac6b-45204e525b35",
+      "modern_label": "Legal",
+      "name": "Bloom Tender",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/spg/79/bloom-tender?utm_source=api",
+      "set": "Special Guests",
+      "set_code": "SPG",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Creature \u2014 Elf Druid",
+      "usd": 13.1,
+      "usd_foil": 16.18
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/4/e/4ea86de4-64d0-445f-b83a-f2c41d54462a.jpg?1783906884",
+      "commander_label": "Legal",
+      "id": "4ea86de4-64d0-445f-b83a-f2c41d54462a",
+      "modern_label": "Legal",
+      "name": "Dracogenesis",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/ptdm/105p/dracogenesis?utm_source=api",
+      "set": "Tarkir: Dragonstorm Promos",
+      "set_code": "PTDM",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Enchantment",
+      "usd": 13.05,
+      "usd_foil": 11.91
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/2/3/2332bc91-b0f2-4911-844d-d1cc915cd6c8.jpg?1783902890",
+      "commander_label": "Legal",
+      "id": "2332bc91-b0f2-4911-844d-d1cc915cd6c8",
+      "modern_label": "Legal",
+      "name": "The Ten Rings",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/msh/251/the-ten-rings?utm_source=api",
+      "set": "Marvel Super Heroes",
+      "set_code": "MSH",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Artifact",
+      "usd": 12.48,
+      "usd_foil": 12.86
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/9/1/9151a1c0-5c2c-4224-9f29-b0f90e589245.jpg?1783909351",
+      "commander_label": "Legal",
+      "id": "9151a1c0-5c2c-4224-9f29-b0f90e589245",
+      "modern_label": "Legal",
+      "name": "Enduring Tenacity",
+      "rarity": "rare",
+      "scryfall_uri": "https://scryfall.com/card/pdsk/95p/enduring-tenacity?utm_source=api",
+      "set": "Duskmourn: House of Horror Promos",
+      "set_code": "PDSK",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Enchantment Creature \u2014 Snake Glimmer",
+      "usd": 12.46,
+      "usd_foil": 12.97
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/3/d/3dd18584-f075-4679-aed4-6ea6ae7f4f77.jpg?1783909882",
+      "commander_label": "Legal",
+      "id": "3dd18584-f075-4679-aed4-6ea6ae7f4f77",
+      "modern_label": "Legal",
+      "name": "Caretaker's Talent",
+      "rarity": "rare",
+      "scryfall_uri": "https://scryfall.com/card/pblb/6p/caretakers-talent?utm_source=api",
+      "set": "Bloomburrow Promos",
+      "set_code": "PBLB",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Enchantment \u2014 Class",
+      "usd": 12.44,
+      "usd_foil": 12.68
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/c/c/ccd070c5-93c1-43bc-9f8d-615fc6824b71.jpg?1783933319",
+      "commander_label": "Legal",
+      "id": "ccd070c5-93c1-43bc-9f8d-615fc6824b71",
+      "modern_label": "Legal",
+      "name": "Liliana, Dreadhorde General",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/pwar/97p/liliana-dreadhorde-general?utm_source=api",
+      "set": "War of the Spark Promos",
+      "set_code": "PWAR",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Planeswalker \u2014 Liliana",
+      "usd": 12.28,
+      "usd_foil": 26.46
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/f/7/f724dde1-84b0-4e3b-a9b8-44cd22bb9f79.jpg?1783906558",
+      "commander_label": "Legal",
+      "id": "f724dde1-84b0-4e3b-a9b8-44cd22bb9f79",
+      "modern_label": "Legal",
+      "name": "Genji Glove",
+      "rarity": "rare",
+      "scryfall_uri": "https://scryfall.com/card/fin/258/genji-glove?utm_source=api",
+      "set": "Final Fantasy",
+      "set_code": "FIN",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Artifact \u2014 Equipment",
+      "usd": 12.21,
+      "usd_foil": 12.39
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/d/4/d4edbd9d-0c75-426f-b893-87e09a18c72c.jpg?1783907586",
+      "commander_label": "Legal",
+      "id": "d4edbd9d-0c75-426f-b893-87e09a18c72c",
+      "modern_label": "Legal",
+      "name": "Sunbillow Verge",
+      "rarity": "rare",
+      "scryfall_uri": "https://scryfall.com/card/pdft/264p/sunbillow-verge?utm_source=api",
+      "set": "Aetherdrift Promos",
+      "set_code": "PDFT",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Land",
+      "usd": 12.14,
+      "usd_foil": 12.63
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/d/5/d5c53af9-7150-4e78-8771-2de7980aa307.jpg?1783905356",
+      "commander_label": "Legal",
+      "id": "d5c53af9-7150-4e78-8771-2de7980aa307",
+      "modern_label": "Legal",
+      "name": "Norman Osborn // Green Goblin",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/spm/39/norman-osborn-green-goblin?utm_source=api",
+      "set": "Marvel's Spider-Man",
+      "set_code": "SPM",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Creature \u2014 Human Scientist Villain // Legendary Creature \u2014 Goblin Human Villain",
+      "usd": 12.1,
+      "usd_foil": 11.63
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/4/7/47babae6-c131-4ab5-9eea-6bbb7a76e9ff.jpg?1783912628",
+      "commander_label": "Legal",
+      "id": "47babae6-c131-4ab5-9eea-6bbb7a76e9ff",
+      "modern_label": "Legal",
+      "name": "Raucous Theater",
+      "rarity": "rare",
+      "scryfall_uri": "https://scryfall.com/card/pmkm/266p/raucous-theater?utm_source=api",
+      "set": "Murders at Karlov Manor Promos",
+      "set_code": "PMKM",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Land \u2014 Swamp Mountain",
+      "usd": 11.9,
+      "usd_foil": 12.66
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/b/a/ba1c767c-0556-4026-826b-2933bef713a6.jpg?1783903543",
+      "commander_label": "Legal",
+      "id": "ba1c767c-0556-4026-826b-2933bef713a6",
+      "modern_label": "Legal",
+      "name": "Improvisation Capstone",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/psos/120p/improvisation-capstone?utm_source=api",
+      "set": "Secrets of Strixhaven Promos",
+      "set_code": "PSOS",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Sorcery \u2014 Lesson",
+      "usd": 11.84,
+      "usd_foil": 12.79
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/f/4/f422d39c-ca99-4b0b-997d-543f84c4f742.jpg?1783909293",
+      "commander_label": "Legal",
+      "id": "f422d39c-ca99-4b0b-997d-543f84c4f742",
+      "modern_label": "Legal",
+      "name": "Blazemire Verge",
+      "rarity": "rare",
+      "scryfall_uri": "https://scryfall.com/card/pdsk/256p/blazemire-verge?utm_source=api",
+      "set": "Duskmourn: House of Horror Promos",
+      "set_code": "PDSK",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Land",
+      "usd": 11.79,
+      "usd_foil": 10.78
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/7/e/7eb9e83d-515d-4911-a06b-9982200277b2.jpg?1783903682",
+      "commander_label": "Legal",
+      "id": "7eb9e83d-515d-4911-a06b-9982200277b2",
+      "modern_label": "Legal",
+      "name": "Emeritus of Woe // Demonic Tutor",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/sos/80/emeritus-of-woe-demonic-tutor?utm_source=api",
+      "set": "Secrets of Strixhaven",
+      "set_code": "SOS",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Creature \u2014 Vampire Warlock // Sorcery",
+      "usd": 11.77,
+      "usd_foil": 12.39
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/b/9/b9ac7673-eae8-4c4b-889e-5025213a6151.jpg?1783910790",
+      "commander_label": "Legal",
+      "id": "b9ac7673-eae8-4c4b-889e-5025213a6151",
+      "modern_label": "Legal",
+      "name": "Ygra, Eater of All",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/blb/241/ygra-eater-of-all?utm_source=api",
+      "set": "Bloomburrow",
+      "set_code": "BLB",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Creature \u2014 Elemental Cat",
+      "usd": 11.75,
+      "usd_foil": 13.44
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/3/2/32ddd5ac-57ed-4e78-8932-a65980191f6e.jpg?1783902889",
+      "commander_label": "Legal",
+      "id": "32ddd5ac-57ed-4e78-8932-a65980191f6e",
+      "modern_label": "Legal",
+      "name": "Ultron, Artificial Malevolence",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/msh/252/ultron-artificial-malevolence?utm_source=api",
+      "set": "Marvel Super Heroes",
+      "set_code": "MSH",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Artifact Creature \u2014 Robot Villain",
+      "usd": 11.7,
+      "usd_foil": 11.2
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/6/1/61824217-bb1b-46f0-9ac0-a720d811d55e.jpg?1783912626",
+      "commander_label": "Legal",
+      "id": "61824217-bb1b-46f0-9ac0-a720d811d55e",
+      "modern_label": "Legal",
+      "name": "Shadowy Backstreet",
+      "rarity": "rare",
+      "scryfall_uri": "https://scryfall.com/card/pmkm/268p/shadowy-backstreet?utm_source=api",
+      "set": "Murders at Karlov Manor Promos",
+      "set_code": "PMKM",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Land \u2014 Plains Swamp",
+      "usd": 11.67,
+      "usd_foil": 14.19
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/c/2/c27e6865-40ba-406c-9dce-d8a7a9b8035b.jpg?1792508272",
+      "commander_label": "Legal",
+      "id": "c27e6865-40ba-406c-9dce-d8a7a9b8035b",
+      "modern_label": "Legal",
+      "name": "Dr. Joseph M'Benga",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/trk/196/dr-joseph-mbenga?utm_source=api",
+      "set": "Star Trek",
+      "set_code": "TRK",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Creature \u2014 Human Doctor",
+      "usd": 11.52,
+      "usd_foil": 17.25
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/9/4/94a5615d-61ca-4541-9f84-4b59010274ec.jpg?1783906818",
+      "commander_label": "Legal",
+      "id": "94a5615d-61ca-4541-9f84-4b59010274ec",
+      "modern_label": "Legal",
+      "name": "Mox Jasper",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/ptdm/246p/mox-jasper?utm_source=api",
+      "set": "Tarkir: Dragonstorm Promos",
+      "set_code": "PTDM",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Artifact",
+      "usd": 11.49,
+      "usd_foil": 13.9
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/2/e/2edbb62f-ad45-4422-850b-68dcc18b4c73.jpg?1783902911",
+      "commander_label": "Legal",
+      "id": "2edbb62f-ad45-4422-850b-68dcc18b4c73",
+      "modern_label": "Legal",
+      "name": "Shang-Chi, Master of Kung Fu",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/msh/187/shang-chi-master-of-kung-fu?utm_source=api",
+      "set": "Marvel Super Heroes",
+      "set_code": "MSH",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Creature \u2014 Human Warrior Hero",
+      "usd": 11.39,
+      "usd_foil": 15.09
+    },
+    {
+      "art_crop": "https://cards.scryfall.io/art_crop/front/a/c/acfde780-899a-4c5b-a39b-f4a3ff129103.jpg?1783910791",
+      "commander_label": "Legal",
+      "id": "acfde780-899a-4c5b-a39b-f4a3ff129103",
+      "modern_label": "Legal",
+      "name": "Ral, Crackling Wit",
+      "rarity": "mythic",
+      "scryfall_uri": "https://scryfall.com/card/blb/230/ral-crackling-wit?utm_source=api",
+      "set": "Bloomburrow",
+      "set_code": "BLB",
+      "standard_label": "Legal",
+      "standard_raw": "legal",
+      "type_line": "Legendary Planeswalker \u2014 Ral",
+      "usd": 11.37,
+      "usd_foil": 13.19
+    }
+  ],
+  "date": "2026-12-29",
+  "facts": {
+    "avg_current": 23.096868686868678,
+    "changes_1d": [
+      {
+        "curr": 29.64,
+        "diff": 5.699999999999999,
+        "name": "Tezzeret, Cruel Captain",
+        "pct": 23.809523809523807,
+        "prev": 23.94,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 14.19,
+        "diff": 2.209999999999999,
+        "name": "Shadowy Backstreet",
+        "pct": 18.4474123539232,
+        "prev": 11.98,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 45.32,
+        "diff": 5.030000000000001,
+        "name": "Ugin, Eye of the Storms",
+        "pct": 12.484487465872428,
+        "prev": 40.29,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 18.94,
+        "diff": 1.9700000000000024,
+        "name": "Thundering Falls",
+        "pct": 11.608721272834428,
+        "prev": 16.97,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 39.43,
+        "diff": 2.979999999999997,
+        "name": "Gleaming Splendor",
+        "pct": 8.175582990397796,
+        "prev": 36.45,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 25.69,
+        "diff": 1.5199999999999996,
+        "name": "Smaug the Magnificent",
+        "pct": 6.28878775341332,
+        "prev": 24.17,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 41.31,
+        "diff": 1.0100000000000051,
+        "name": "Bloodthirsty Conqueror",
+        "pct": 2.506203473945422,
+        "prev": 40.3,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 24.49,
+        "diff": 0.5799999999999983,
+        "name": "Cloud, Midgar Mercenary",
+        "pct": 2.4257632789627697,
+        "prev": 23.91,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 36.83,
+        "diff": 0.6799999999999997,
+        "name": "Ghalta, Stampede Tyrant",
+        "pct": 1.881051175656984,
+        "prev": 36.15,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 29.44,
+        "diff": 0.490000000000002,
+        "name": "The Walls of Ba Sing Se",
+        "pct": 1.692573402417969,
+        "prev": 28.95,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 30.52,
+        "diff": 0.46000000000000085,
+        "name": "Krang, Utrom Warlord",
+        "pct": 1.5302727877578206,
+        "prev": 30.06,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 13.44,
+        "diff": 0.1999999999999993,
+        "name": "Ygra, Eater of All",
+        "pct": 1.5105740181268827,
+        "prev": 13.24,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 39.25,
+        "diff": 0.5200000000000031,
+        "name": "Quantum Riddler",
+        "pct": 1.342628453395309,
+        "prev": 38.73,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 10.78,
+        "diff": 0.1399999999999988,
+        "name": "Blazemire Verge",
+        "pct": 1.315789473684199,
+        "prev": 10.64,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 14.89,
+        "diff": 0.19000000000000128,
+        "name": "Fomori Vault",
+        "pct": 1.2925170068027299,
+        "prev": 14.7,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 19.18,
+        "diff": 0.23000000000000043,
+        "name": "Mj\u00f6lnir, Hammer of Thor",
+        "pct": 1.2137203166226935,
+        "prev": 18.95,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 15.64,
+        "diff": 0.17999999999999972,
+        "name": "Uthros, Titanic Godcore",
+        "pct": 1.164294954721861,
+        "prev": 15.46,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 12.39,
+        "diff": 0.14000000000000057,
+        "name": "Emeritus of Woe // Demonic Tutor",
+        "pct": 1.1428571428571475,
+        "prev": 12.25,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 16.08,
+        "diff": 0.11999999999999744,
+        "name": "Monument to Endurance",
+        "pct": 0.7518796992481042,
+        "prev": 15.96,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 12.75,
+        "diff": 0.08999999999999986,
+        "name": "The Earth Crystal",
+        "pct": 0.7109004739336481,
+        "prev": 12.66,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 40.21,
+        "diff": 0.2700000000000031,
+        "name": "Ouroboroid",
+        "pct": 0.6760140210315552,
+        "prev": 39.94,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 24.45,
+        "diff": 0.14999999999999858,
+        "name": "Simulacrum Synthesizer",
+        "pct": 0.6172839506172781,
+        "prev": 24.3,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 17.11,
+        "diff": 0.09999999999999787,
+        "name": "Underground Mortuary",
+        "pct": 0.5878894767783531,
+        "prev": 17.01,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 43.9,
+        "diff": 0.21000000000000085,
+        "name": "The Theorist, Jace Beleren",
+        "pct": 0.48065918974593924,
+        "prev": 43.69,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 17.47,
+        "diff": 0.07000000000000028,
+        "name": "Bitterbloom Bearer",
+        "pct": 0.40229885057471426,
+        "prev": 17.4,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 38.04,
+        "diff": 0.11999999999999744,
+        "name": "Bloodletter of Aclazotz",
+        "pct": 0.3164556962025249,
+        "prev": 37.92,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 12.86,
+        "diff": 0.03999999999999915,
+        "name": "The Ten Rings",
+        "pct": 0.3120124804992133,
+        "prev": 12.82,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 16.26,
+        "diff": 0.05000000000000071,
+        "name": "Captain James T. Kirk",
+        "pct": 0.3084515731030272,
+        "prev": 16.21,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 29.86,
+        "diff": 0.0799999999999983,
+        "name": "Terror of the Peaks",
+        "pct": 0.2686366689052998,
+        "prev": 29.78,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 15.09,
+        "diff": 0.03999999999999915,
+        "name": "Shang-Chi, Master of Kung Fu",
+        "pct": 0.2657807308970043,
+        "prev": 15.05,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 35.4,
+        "diff": 0.07000000000000028,
+        "name": "Delney, Streetwise Lookout",
+        "pct": 0.19813189923577776,
+        "prev": 35.33,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 56.31,
+        "diff": 0.10999999999999943,
+        "name": "Deep Space 9",
+        "pct": 0.195729537366547,
+        "prev": 56.2,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 45.3,
+        "diff": 0.03999999999999915,
+        "name": "Agatha's Soul Cauldron",
+        "pct": 0.08837825894829683,
+        "prev": 45.26,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 13.54,
+        "diff": 0.009999999999999787,
+        "name": "Hedge Maze",
+        "pct": 0.0739098300073894,
+        "prev": 13.53,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 56.88,
+        "diff": 0.030000000000001137,
+        "name": "Cavern of Souls",
+        "pct": 0.05277044854881466,
+        "prev": 56.85,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 24.02,
+        "diff": 0.00999999999999801,
+        "name": "Chronicle of Victory",
+        "pct": 0.04164931278633074,
+        "prev": 24.01,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 49.17,
+        "diff": 0.0,
+        "name": "Elspeth, Storm Slayer",
+        "pct": 0.0,
+        "prev": 49.17,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 39.9,
+        "diff": 0.0,
+        "name": "Vaultborn Tyrant",
+        "pct": 0.0,
+        "prev": 39.9,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 40.35,
+        "diff": 0.0,
+        "name": "Ojer Taq, Deepest Foundation // Temple of Civilization",
+        "pct": 0.0,
+        "prev": 40.35,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 29.87,
+        "diff": 0.0,
+        "name": "Lumra, Bellow of the Woods",
+        "pct": 0.0,
+        "prev": 29.87,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 33.09,
+        "diff": 0.0,
+        "name": "Summon: Bahamut",
+        "pct": 0.0,
+        "prev": 33.09,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 31.34,
+        "diff": 0.0,
+        "name": "Three Tree City",
+        "pct": 0.0,
+        "prev": 31.34,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 23.81,
+        "diff": 0.0,
+        "name": "Valgavoth, Terror Eater",
+        "pct": 0.0,
+        "prev": 23.81,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 25.12,
+        "diff": 0.0,
+        "name": "Twinflame Tyrant",
+        "pct": 0.0,
+        "prev": 25.12,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 25.29,
+        "diff": 0.0,
+        "name": "Craterhoof Behemoth",
+        "pct": 0.0,
+        "prev": 25.29,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 22.71,
+        "diff": 0.0,
+        "name": "Exalted Sunborn",
+        "pct": 0.0,
+        "prev": 22.71,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 26.07,
+        "diff": 0.0,
+        "name": "Hexing Squelcher",
+        "pct": 0.0,
+        "prev": 26.07,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 33.98,
+        "diff": 0.0,
+        "name": "Ojer Axonil, Deepest Might // Temple of Power",
+        "pct": 0.0,
+        "prev": 33.98,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 24.65,
+        "diff": 0.0,
+        "name": "Sword of Wealth and Power",
+        "pct": 0.0,
+        "prev": 24.65,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 21.71,
+        "diff": 0.0,
+        "name": "Bristly Bill, Spine Sower",
+        "pct": 0.0,
+        "prev": 21.71,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 20.56,
+        "diff": 0.0,
+        "name": "Beseech the Mirror",
+        "pct": 0.0,
+        "prev": 20.56,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 22.5,
+        "diff": 0.0,
+        "name": "Super Shredder",
+        "pct": 0.0,
+        "prev": 22.5,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 20.17,
+        "diff": 0.0,
+        "name": "Traveling Chocobo",
+        "pct": 0.0,
+        "prev": 20.17,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 19.7,
+        "diff": 0.0,
+        "name": "Voice of Victory",
+        "pct": 0.0,
+        "prev": 19.7,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 17.84,
+        "diff": 0.0,
+        "name": "Generous Plunderer",
+        "pct": 0.0,
+        "prev": 17.84,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 19.28,
+        "diff": 0.0,
+        "name": "Dawnsire, Sunstar Dreadnought",
+        "pct": 0.0,
+        "prev": 19.28,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 17.99,
+        "diff": 0.0,
+        "name": "Bria, Riptide Rogue",
+        "pct": 0.0,
+        "prev": 17.99,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 19.08,
+        "diff": 0.0,
+        "name": "Evendo, Waking Haven",
+        "pct": 0.0,
+        "prev": 19.08,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 16.88,
+        "diff": 0.0,
+        "name": "Enduring Vitality",
+        "pct": 0.0,
+        "prev": 16.88,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 23.28,
+        "diff": 0.0,
+        "name": "The Aetherspark",
+        "pct": 0.0,
+        "prev": 23.28,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 17.92,
+        "diff": 0.0,
+        "name": "Overlord of the Balemurk",
+        "pct": 0.0,
+        "prev": 17.92,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 13.51,
+        "diff": 0.0,
+        "name": "Mossborn Hydra",
+        "pct": 0.0,
+        "prev": 13.51,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 15.2,
+        "diff": 0.0,
+        "name": "Summon: Knights of Round",
+        "pct": 0.0,
+        "prev": 15.2,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 13.21,
+        "diff": 0.0,
+        "name": "Redirect Lightning",
+        "pct": 0.0,
+        "prev": 13.21,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 16.18,
+        "diff": 0.0,
+        "name": "Bloom Tender",
+        "pct": 0.0,
+        "prev": 16.18,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 11.91,
+        "diff": 0.0,
+        "name": "Dracogenesis",
+        "pct": 0.0,
+        "prev": 11.91,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 12.68,
+        "diff": 0.0,
+        "name": "Caretaker's Talent",
+        "pct": 0.0,
+        "prev": 12.68,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 12.63,
+        "diff": 0.0,
+        "name": "Sunbillow Verge",
+        "pct": 0.0,
+        "prev": 12.63,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 12.66,
+        "diff": 0.0,
+        "name": "Raucous Theater",
+        "pct": 0.0,
+        "prev": 12.66,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 12.79,
+        "diff": 0.0,
+        "name": "Improvisation Capstone",
+        "pct": 0.0,
+        "prev": 12.79,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 13.9,
+        "diff": 0.0,
+        "name": "Mox Jasper",
+        "pct": 0.0,
+        "prev": 13.9,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 13.19,
+        "diff": 0.0,
+        "name": "Ral, Crackling Wit",
+        "pct": 0.0,
+        "prev": 13.19,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 57.18,
+        "diff": -0.020000000000003126,
+        "name": "Roaming Throne",
+        "pct": -0.03496503496504043,
+        "prev": 57.2,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 17.69,
+        "diff": -0.029999999999997584,
+        "name": "Maha, Its Feathers Night",
+        "pct": -0.1693002257336207,
+        "prev": 17.72,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 19.63,
+        "diff": -0.0400000000000027,
+        "name": "Bonehoard Dracosaur",
+        "pct": -0.20335536349772595,
+        "prev": 19.67,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 57.57,
+        "diff": -0.11999999999999744,
+        "name": "Buster Sword",
+        "pct": -0.20800832033280886,
+        "prev": 57.69,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 22.14,
+        "diff": -0.05999999999999872,
+        "name": "Sire of Seven Deaths",
+        "pct": -0.2702702702702645,
+        "prev": 22.2,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 17.25,
+        "diff": -0.05000000000000071,
+        "name": "Dr. Joseph M'Benga",
+        "pct": -0.28901734104046656,
+        "prev": 17.3,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 12.97,
+        "diff": -0.03999999999999915,
+        "name": "Enduring Tenacity",
+        "pct": -0.30745580322827937,
+        "prev": 13.01,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 11.63,
+        "diff": -0.049999999999998934,
+        "name": "Norman Osborn // Green Goblin",
+        "pct": -0.4280821917808128,
+        "prev": 11.68,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 108.31,
+        "diff": -0.4899999999999949,
+        "name": "The Soul Stone",
+        "pct": -0.4503676470588188,
+        "prev": 108.8,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 14.92,
+        "diff": -0.07000000000000028,
+        "name": "Riverpyre Verge",
+        "pct": -0.4669779853235509,
+        "prev": 14.99,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 20.13,
+        "diff": -0.10999999999999943,
+        "name": "Borg Cube",
+        "pct": -0.5434782608695624,
+        "prev": 20.24,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 23.82,
+        "diff": -0.14999999999999858,
+        "name": "Icetill Explorer",
+        "pct": -0.625782227784725,
+        "prev": 23.97,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 84.7,
+        "diff": -0.5600000000000023,
+        "name": "The Mind Stone",
+        "pct": -0.6568144499179008,
+        "prev": 85.26,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 21.17,
+        "diff": -0.13999999999999702,
+        "name": "Starting Town",
+        "pct": -0.656968559361788,
+        "prev": 21.31,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 34.58,
+        "diff": -0.25,
+        "name": "Doubling Season",
+        "pct": -0.7177720356014929,
+        "prev": 34.83,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 20.96,
+        "diff": -0.16000000000000014,
+        "name": "Jadzia Dax, Living Legacy",
+        "pct": -0.7575757575757582,
+        "prev": 21.12,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 16.53,
+        "diff": -0.14999999999999858,
+        "name": "Meticulous Archive",
+        "pct": -0.8992805755395598,
+        "prev": 16.68,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 35.79,
+        "diff": -0.35999999999999943,
+        "name": "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",
+        "pct": -0.9958506224066376,
+        "prev": 36.15,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 46.68,
+        "diff": -0.5300000000000011,
+        "name": "Grand Abolisher",
+        "pct": -1.1226435077314152,
+        "prev": 47.21,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 35.4,
+        "diff": -0.4299999999999997,
+        "name": "Wan Shi Tong, Librarian",
+        "pct": -1.2001116382919335,
+        "prev": 35.83,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 25.24,
+        "diff": -0.3100000000000023,
+        "name": "Moonshadow",
+        "pct": -1.2133072407045098,
+        "prev": 25.55,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 12.39,
+        "diff": -0.16999999999999993,
+        "name": "Genji Glove",
+        "pct": -1.3535031847133752,
+        "prev": 12.56,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 25.62,
+        "diff": -0.4299999999999997,
+        "name": "Mr. Spock, Science Officer",
+        "pct": -1.6506717850287895,
+        "prev": 26.05,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 11.2,
+        "diff": -0.19000000000000128,
+        "name": "Ultron, Artificial Malevolence",
+        "pct": -1.6681299385425925,
+        "prev": 11.39,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 26.46,
+        "diff": -0.4499999999999993,
+        "name": "Liliana, Dreadhorde General",
+        "pct": -1.6722408026755828,
+        "prev": 26.91,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 20.45,
+        "diff": -0.4700000000000024,
+        "name": "The Queen of Dale",
+        "pct": -2.246653919694084,
+        "prev": 20.92,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 20.72,
+        "diff": -1.2900000000000027,
+        "name": "Hexhaven Invigorator",
+        "pct": -5.8609722853248645,
+        "prev": 22.01,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 17.82,
+        "diff": -1.259999999999998,
+        "name": "Death Is Irrelevant",
+        "pct": -6.6037735849056505,
+        "prev": 19.08,
+        "snapshot_date": "2026-12-28"
+      }
+    ],
+    "changes_30d": [
+      {
+        "curr": 46.68,
+        "diff": 29.24,
+        "name": "Grand Abolisher",
+        "pct": 167.66055045871556,
+        "prev": 17.44,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 17.25,
+        "diff": 5.92,
+        "name": "Dr. Joseph M'Benga",
+        "pct": 52.25066195939982,
+        "prev": 11.33,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 29.64,
+        "diff": 7.140000000000001,
+        "name": "Tezzeret, Cruel Captain",
+        "pct": 31.733333333333334,
+        "prev": 22.5,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 30.52,
+        "diff": 7.009999999999998,
+        "name": "Krang, Utrom Warlord",
+        "pct": 29.817099106763067,
+        "prev": 23.51,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 25.62,
+        "diff": 5.120000000000001,
+        "name": "Mr. Spock, Science Officer",
+        "pct": 24.975609756097565,
+        "prev": 20.5,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 19.28,
+        "diff": 3.830000000000002,
+        "name": "Dawnsire, Sunstar Dreadnought",
+        "pct": 24.789644012944997,
+        "prev": 15.45,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 23.81,
+        "diff": 3.8099999999999987,
+        "name": "Valgavoth, Terror Eater",
+        "pct": 19.049999999999994,
+        "prev": 20.0,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 39.43,
+        "diff": 5.960000000000001,
+        "name": "Gleaming Splendor",
+        "pct": 17.80699133552435,
+        "prev": 33.47,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 17.47,
+        "diff": 2.619999999999999,
+        "name": "Bitterbloom Bearer",
+        "pct": 17.64309764309764,
+        "prev": 14.85,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 29.44,
+        "diff": 4.200000000000003,
+        "name": "The Walls of Ba Sing Se",
+        "pct": 16.640253565768635,
+        "prev": 25.24,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 25.24,
+        "diff": 3.509999999999998,
+        "name": "Moonshadow",
+        "pct": 16.15278416935112,
+        "prev": 21.73,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 25.69,
+        "diff": 3.530000000000001,
+        "name": "Smaug the Magnificent",
+        "pct": 15.929602888086647,
+        "prev": 22.16,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 16.18,
+        "diff": 2.16,
+        "name": "Bloom Tender",
+        "pct": 15.406562054208276,
+        "prev": 14.02,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 17.99,
+        "diff": 2.3599999999999977,
+        "name": "Bria, Riptide Rogue",
+        "pct": 15.099168266154814,
+        "prev": 15.63,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 40.35,
+        "diff": 5.259999999999998,
+        "name": "Ojer Taq, Deepest Foundation // Temple of Civilization",
+        "pct": 14.990025648332853,
+        "prev": 35.09,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 26.07,
+        "diff": 3.3599999999999994,
+        "name": "Hexing Squelcher",
+        "pct": 14.795244385733152,
+        "prev": 22.71,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 20.45,
+        "diff": 2.289999999999999,
+        "name": "The Queen of Dale",
+        "pct": 12.610132158590304,
+        "prev": 18.16,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 22.5,
+        "diff": 2.4400000000000013,
+        "name": "Super Shredder",
+        "pct": 12.163509471585252,
+        "prev": 20.06,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 41.31,
+        "diff": 4.43,
+        "name": "Bloodthirsty Conqueror",
+        "pct": 12.011930585683297,
+        "prev": 36.88,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 22.14,
+        "diff": 2.1700000000000017,
+        "name": "Sire of Seven Deaths",
+        "pct": 10.86629944917377,
+        "prev": 19.97,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 23.28,
+        "diff": 2.280000000000001,
+        "name": "The Aetherspark",
+        "pct": 10.857142857142863,
+        "prev": 21.0,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 12.39,
+        "diff": 1.2100000000000009,
+        "name": "Emeritus of Woe // Demonic Tutor",
+        "pct": 10.822898032200365,
+        "prev": 11.18,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 18.94,
+        "diff": 1.8000000000000007,
+        "name": "Thundering Falls",
+        "pct": 10.50175029171529,
+        "prev": 17.14,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 14.89,
+        "diff": 1.4000000000000004,
+        "name": "Fomori Vault",
+        "pct": 10.378057820607859,
+        "prev": 13.49,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 15.64,
+        "diff": 1.4700000000000006,
+        "name": "Uthros, Titanic Godcore",
+        "pct": 10.374029640084691,
+        "prev": 14.17,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 22.71,
+        "diff": 2.1300000000000026,
+        "name": "Exalted Sunborn",
+        "pct": 10.349854227405261,
+        "prev": 20.58,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 23.82,
+        "diff": 2.219999999999999,
+        "name": "Icetill Explorer",
+        "pct": 10.277777777777771,
+        "prev": 21.6,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 57.18,
+        "diff": 5.020000000000003,
+        "name": "Roaming Throne",
+        "pct": 9.624233128834362,
+        "prev": 52.16,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 24.45,
+        "diff": 2.1400000000000006,
+        "name": "Simulacrum Synthesizer",
+        "pct": 9.592111160914392,
+        "prev": 22.31,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 33.09,
+        "diff": 2.820000000000004,
+        "name": "Summon: Bahamut",
+        "pct": 9.316154608523302,
+        "prev": 30.27,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 19.63,
+        "diff": 1.5599999999999987,
+        "name": "Bonehoard Dracosaur",
+        "pct": 8.633093525179849,
+        "prev": 18.07,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 45.32,
+        "diff": 3.6000000000000014,
+        "name": "Ugin, Eye of the Storms",
+        "pct": 8.628954937679774,
+        "prev": 41.72,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 45.3,
+        "diff": 3.529999999999994,
+        "name": "Agatha's Soul Cauldron",
+        "pct": 8.451041417285118,
+        "prev": 41.77,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 40.21,
+        "diff": 3.0900000000000034,
+        "name": "Ouroboroid",
+        "pct": 8.324353448275872,
+        "prev": 37.12,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 20.17,
+        "diff": 1.5400000000000027,
+        "name": "Traveling Chocobo",
+        "pct": 8.266237251744514,
+        "prev": 18.63,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 39.9,
+        "diff": 2.979999999999997,
+        "name": "Vaultborn Tyrant",
+        "pct": 8.071505958829894,
+        "prev": 36.92,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 29.87,
+        "diff": 2.2300000000000004,
+        "name": "Lumra, Bellow of the Woods",
+        "pct": 8.068017366136036,
+        "prev": 27.64,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 36.83,
+        "diff": 2.5799999999999983,
+        "name": "Ghalta, Stampede Tyrant",
+        "pct": 7.5328467153284615,
+        "prev": 34.25,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 13.21,
+        "diff": 0.8800000000000008,
+        "name": "Redirect Lightning",
+        "pct": 7.137064071370647,
+        "prev": 12.33,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 12.86,
+        "diff": 0.8200000000000003,
+        "name": "The Ten Rings",
+        "pct": 6.8106312292358835,
+        "prev": 12.04,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 35.79,
+        "diff": 2.229999999999997,
+        "name": "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",
+        "pct": 6.64481525625744,
+        "prev": 33.56,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 14.92,
+        "diff": 0.9199999999999999,
+        "name": "Riverpyre Verge",
+        "pct": 6.571428571428571,
+        "prev": 14.0,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 13.44,
+        "diff": 0.6999999999999993,
+        "name": "Ygra, Eater of All",
+        "pct": 5.494505494505489,
+        "prev": 12.74,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 24.02,
+        "diff": 1.2300000000000004,
+        "name": "Chronicle of Victory",
+        "pct": 5.397103992979379,
+        "prev": 22.79,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 56.31,
+        "diff": 2.8000000000000043,
+        "name": "Deep Space 9",
+        "pct": 5.23266679125398,
+        "prev": 53.51,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 13.51,
+        "diff": 0.6400000000000006,
+        "name": "Mossborn Hydra",
+        "pct": 4.972804972804978,
+        "prev": 12.87,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 25.29,
+        "diff": 1.1499999999999986,
+        "name": "Craterhoof Behemoth",
+        "pct": 4.763877381938685,
+        "prev": 24.14,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 16.88,
+        "diff": 0.759999999999998,
+        "name": "Enduring Vitality",
+        "pct": 4.7146401985111535,
+        "prev": 16.12,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 34.58,
+        "diff": 1.5,
+        "name": "Doubling Season",
+        "pct": 4.534461910519952,
+        "prev": 33.08,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 49.17,
+        "diff": 2.0799999999999983,
+        "name": "Elspeth, Storm Slayer",
+        "pct": 4.417073688681245,
+        "prev": 47.09,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 24.65,
+        "diff": 1.0299999999999976,
+        "name": "Sword of Wealth and Power",
+        "pct": 4.360711261642666,
+        "prev": 23.62,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 84.7,
+        "diff": 3.519999999999996,
+        "name": "The Mind Stone",
+        "pct": 4.336043360433599,
+        "prev": 81.18,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 12.68,
+        "diff": 0.4900000000000002,
+        "name": "Caretaker's Talent",
+        "pct": 4.019688269073013,
+        "prev": 12.19,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 20.72,
+        "diff": 0.759999999999998,
+        "name": "Hexhaven Invigorator",
+        "pct": 3.807615230460912,
+        "prev": 19.96,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 10.78,
+        "diff": 0.3899999999999988,
+        "name": "Blazemire Verge",
+        "pct": 3.7536092396535015,
+        "prev": 10.39,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 11.91,
+        "diff": 0.41000000000000014,
+        "name": "Dracogenesis",
+        "pct": 3.565217391304349,
+        "prev": 11.5,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 15.09,
+        "diff": 0.5099999999999998,
+        "name": "Shang-Chi, Master of Kung Fu",
+        "pct": 3.4979423868312742,
+        "prev": 14.58,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 19.18,
+        "diff": 0.629999999999999,
+        "name": "Mj\u00f6lnir, Hammer of Thor",
+        "pct": 3.396226415094334,
+        "prev": 18.55,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 31.34,
+        "diff": 0.8900000000000006,
+        "name": "Three Tree City",
+        "pct": 2.9228243021346487,
+        "prev": 30.45,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 56.88,
+        "diff": 1.5800000000000054,
+        "name": "Cavern of Souls",
+        "pct": 2.857142857142867,
+        "prev": 55.3,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 12.63,
+        "diff": 0.3500000000000014,
+        "name": "Sunbillow Verge",
+        "pct": 2.850162866449523,
+        "prev": 12.28,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 35.4,
+        "diff": 0.8399999999999963,
+        "name": "Delney, Streetwise Lookout",
+        "pct": 2.4305555555555447,
+        "prev": 34.56,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 43.9,
+        "diff": 1.019999999999996,
+        "name": "The Theorist, Jace Beleren",
+        "pct": 2.378731343283573,
+        "prev": 42.88,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 19.7,
+        "diff": 0.4399999999999977,
+        "name": "Voice of Victory",
+        "pct": 2.2845275181723657,
+        "prev": 19.26,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 12.79,
+        "diff": 0.23999999999999844,
+        "name": "Improvisation Capstone",
+        "pct": 1.9123505976095492,
+        "prev": 12.55,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 12.97,
+        "diff": 0.21000000000000085,
+        "name": "Enduring Tenacity",
+        "pct": 1.6457680250783768,
+        "prev": 12.76,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 20.56,
+        "diff": 0.21999999999999886,
+        "name": "Beseech the Mirror",
+        "pct": 1.0816125860373593,
+        "prev": 20.34,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 21.71,
+        "diff": 0.23000000000000043,
+        "name": "Bristly Bill, Spine Sower",
+        "pct": 1.0707635009311007,
+        "prev": 21.48,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 17.82,
+        "diff": 0.16000000000000014,
+        "name": "Death Is Irrelevant",
+        "pct": 0.9060022650056633,
+        "prev": 17.66,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 17.11,
+        "diff": 0.129999999999999,
+        "name": "Underground Mortuary",
+        "pct": 0.7656065959952827,
+        "prev": 16.98,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 19.08,
+        "diff": 0.129999999999999,
+        "name": "Evendo, Waking Haven",
+        "pct": 0.6860158311345594,
+        "prev": 18.95,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 21.17,
+        "diff": 0.10000000000000142,
+        "name": "Starting Town",
+        "pct": 0.4746084480303817,
+        "prev": 21.07,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 13.19,
+        "diff": 0.049999999999998934,
+        "name": "Ral, Crackling Wit",
+        "pct": 0.3805175038051669,
+        "prev": 13.14,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 38.04,
+        "diff": 0.060000000000002274,
+        "name": "Bloodletter of Aclazotz",
+        "pct": 0.1579778830963725,
+        "prev": 37.98,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 12.66,
+        "diff": -0.03999999999999915,
+        "name": "Raucous Theater",
+        "pct": -0.3149606299212532,
+        "prev": 12.7,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 14.19,
+        "diff": -0.05000000000000071,
+        "name": "Shadowy Backstreet",
+        "pct": -0.35112359550562294,
+        "prev": 14.24,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 16.26,
+        "diff": -0.09999999999999787,
+        "name": "Captain James T. Kirk",
+        "pct": -0.6112469437652682,
+        "prev": 16.36,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 11.2,
+        "diff": -0.07000000000000028,
+        "name": "Ultron, Artificial Malevolence",
+        "pct": -0.6211180124223628,
+        "prev": 11.27,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 39.25,
+        "diff": -0.45000000000000284,
+        "name": "Quantum Riddler",
+        "pct": -1.133501259445851,
+        "prev": 39.7,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 33.98,
+        "diff": -0.6500000000000057,
+        "name": "Ojer Axonil, Deepest Might // Temple of Power",
+        "pct": -1.8769852728847982,
+        "prev": 34.63,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 35.4,
+        "diff": -0.7199999999999989,
+        "name": "Wan Shi Tong, Librarian",
+        "pct": -1.9933554817275718,
+        "prev": 36.12,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 57.57,
+        "diff": -2.539999999999999,
+        "name": "Buster Sword",
+        "pct": -4.225586424887704,
+        "prev": 60.11,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 13.54,
+        "diff": -0.620000000000001,
+        "name": "Hedge Maze",
+        "pct": -4.378531073446334,
+        "prev": 14.16,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 17.92,
+        "diff": -0.8999999999999986,
+        "name": "Overlord of the Balemurk",
+        "pct": -4.782146652497335,
+        "prev": 18.82,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 108.31,
+        "diff": -5.509999999999991,
+        "name": "The Soul Stone",
+        "pct": -4.840976981198375,
+        "prev": 113.82,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 29.86,
+        "diff": -1.7800000000000011,
+        "name": "Terror of the Peaks",
+        "pct": -5.6257901390644784,
+        "prev": 31.64,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 24.49,
+        "diff": -1.620000000000001,
+        "name": "Cloud, Midgar Mercenary",
+        "pct": -6.2045193412485675,
+        "prev": 26.11,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 15.2,
+        "diff": -1.1600000000000001,
+        "name": "Summon: Knights of Round",
+        "pct": -7.0904645476772625,
+        "prev": 16.36,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 12.75,
+        "diff": -1.0199999999999996,
+        "name": "The Earth Crystal",
+        "pct": -7.407407407407404,
+        "prev": 13.77,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 25.12,
+        "diff": -2.25,
+        "name": "Twinflame Tyrant",
+        "pct": -8.220679576178297,
+        "prev": 27.37,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 16.53,
+        "diff": -1.5599999999999987,
+        "name": "Meticulous Archive",
+        "pct": -8.623548922056377,
+        "prev": 18.09,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 16.08,
+        "diff": -1.8200000000000003,
+        "name": "Monument to Endurance",
+        "pct": -10.16759776536313,
+        "prev": 17.9,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 17.69,
+        "diff": -2.0700000000000003,
+        "name": "Maha, Its Feathers Night",
+        "pct": -10.475708502024291,
+        "prev": 19.76,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 13.9,
+        "diff": -2.3499999999999996,
+        "name": "Mox Jasper",
+        "pct": -14.46153846153846,
+        "prev": 16.25,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 20.96,
+        "diff": -3.5700000000000003,
+        "name": "Jadzia Dax, Living Legacy",
+        "pct": -14.553607827150428,
+        "prev": 24.53,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 17.84,
+        "diff": -3.7300000000000004,
+        "name": "Generous Plunderer",
+        "pct": -17.29253592953176,
+        "prev": 21.57,
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "curr": 20.13,
+        "diff": -10.720000000000002,
+        "name": "Borg Cube",
+        "pct": -34.7487844408428,
+        "prev": 30.85,
+        "snapshot_date": "2026-11-29"
+      }
+    ],
+    "changes_7d": [
+      {
+        "curr": 46.68,
+        "diff": 27.99,
+        "name": "Grand Abolisher",
+        "pct": 149.7592295345104,
+        "prev": 18.69,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 29.64,
+        "diff": 6.140000000000001,
+        "name": "Tezzeret, Cruel Captain",
+        "pct": 26.127659574468087,
+        "prev": 23.5,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 26.46,
+        "diff": 4.960000000000001,
+        "name": "Liliana, Dreadhorde General",
+        "pct": 23.06976744186047,
+        "prev": 21.5,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 14.19,
+        "diff": 2.289999999999999,
+        "name": "Shadowy Backstreet",
+        "pct": 19.24369747899159,
+        "prev": 11.9,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 11.63,
+        "diff": 1.8400000000000016,
+        "name": "Norman Osborn // Green Goblin",
+        "pct": 18.794688457609823,
+        "prev": 9.79,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 25.69,
+        "diff": 3.610000000000003,
+        "name": "Smaug the Magnificent",
+        "pct": 16.349637681159436,
+        "prev": 22.08,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 45.32,
+        "diff": 4.93,
+        "name": "Ugin, Eye of the Storms",
+        "pct": 12.20599158207477,
+        "prev": 40.39,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 18.94,
+        "diff": 1.9299999999999997,
+        "name": "Thundering Falls",
+        "pct": 11.346266901822455,
+        "prev": 17.01,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 25.24,
+        "diff": 2.4399999999999977,
+        "name": "Moonshadow",
+        "pct": 10.701754385964902,
+        "prev": 22.8,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 15.2,
+        "diff": 1.42,
+        "name": "Summon: Knights of Round",
+        "pct": 10.304789550072568,
+        "prev": 13.78,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 19.18,
+        "diff": 1.6499999999999986,
+        "name": "Mj\u00f6lnir, Hammer of Thor",
+        "pct": 9.41243582430119,
+        "prev": 17.53,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 39.43,
+        "diff": 2.3900000000000006,
+        "name": "Gleaming Splendor",
+        "pct": 6.452483801295898,
+        "prev": 37.04,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 12.39,
+        "diff": 0.75,
+        "name": "Emeritus of Woe // Demonic Tutor",
+        "pct": 6.443298969072164,
+        "prev": 11.64,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 22.14,
+        "diff": 1.3399999999999999,
+        "name": "Sire of Seven Deaths",
+        "pct": 6.442307692307692,
+        "prev": 20.8,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 20.96,
+        "diff": 1.2600000000000016,
+        "name": "Jadzia Dax, Living Legacy",
+        "pct": 6.395939086294425,
+        "prev": 19.7,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 17.25,
+        "diff": 1.0300000000000011,
+        "name": "Dr. Joseph M'Benga",
+        "pct": 6.35018495684341,
+        "prev": 16.22,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 41.31,
+        "diff": 2.289999999999999,
+        "name": "Bloodthirsty Conqueror",
+        "pct": 5.868785238339311,
+        "prev": 39.02,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 23.81,
+        "diff": 1.0199999999999996,
+        "name": "Valgavoth, Terror Eater",
+        "pct": 4.4756472136902135,
+        "prev": 22.79,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 17.11,
+        "diff": 0.7300000000000004,
+        "name": "Underground Mortuary",
+        "pct": 4.4566544566544595,
+        "prev": 16.38,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 22.5,
+        "diff": 0.8999999999999986,
+        "name": "Super Shredder",
+        "pct": 4.16666666666666,
+        "prev": 21.6,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 12.86,
+        "diff": 0.5099999999999998,
+        "name": "The Ten Rings",
+        "pct": 4.129554655870444,
+        "prev": 12.35,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 35.79,
+        "diff": 1.4099999999999966,
+        "name": "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",
+        "pct": 4.101221640488646,
+        "prev": 34.38,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 24.45,
+        "diff": 0.9499999999999993,
+        "name": "Simulacrum Synthesizer",
+        "pct": 4.042553191489358,
+        "prev": 23.5,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 24.02,
+        "diff": 0.9299999999999997,
+        "name": "Chronicle of Victory",
+        "pct": 4.027717626678214,
+        "prev": 23.09,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 29.87,
+        "diff": 1.1400000000000006,
+        "name": "Lumra, Bellow of the Woods",
+        "pct": 3.9679777236338345,
+        "prev": 28.73,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 39.9,
+        "diff": 1.3200000000000003,
+        "name": "Vaultborn Tyrant",
+        "pct": 3.4214618973561444,
+        "prev": 38.58,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 25.62,
+        "diff": 0.8300000000000018,
+        "name": "Mr. Spock, Science Officer",
+        "pct": 3.348124243646639,
+        "prev": 24.79,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 23.28,
+        "diff": 0.6900000000000013,
+        "name": "The Aetherspark",
+        "pct": 3.0544488711819446,
+        "prev": 22.59,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 17.99,
+        "diff": 0.5199999999999996,
+        "name": "Bria, Riptide Rogue",
+        "pct": 2.9765311963365746,
+        "prev": 17.47,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 36.83,
+        "diff": 1.0,
+        "name": "Ghalta, Stampede Tyrant",
+        "pct": 2.790957298353335,
+        "prev": 35.83,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 43.9,
+        "diff": 1.1400000000000006,
+        "name": "The Theorist, Jace Beleren",
+        "pct": 2.6660430308699734,
+        "prev": 42.76,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 24.65,
+        "diff": 0.5700000000000003,
+        "name": "Sword of Wealth and Power",
+        "pct": 2.3671096345514964,
+        "prev": 24.08,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 21.17,
+        "diff": 0.4200000000000017,
+        "name": "Starting Town",
+        "pct": 2.024096385542177,
+        "prev": 20.75,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 20.45,
+        "diff": 0.3999999999999986,
+        "name": "The Queen of Dale",
+        "pct": 1.9950124688279232,
+        "prev": 20.05,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 13.51,
+        "diff": 0.2599999999999998,
+        "name": "Mossborn Hydra",
+        "pct": 1.9622641509433947,
+        "prev": 13.25,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 15.09,
+        "diff": 0.27999999999999936,
+        "name": "Shang-Chi, Master of Kung Fu",
+        "pct": 1.8906144496961468,
+        "prev": 14.81,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 29.44,
+        "diff": 0.5199999999999996,
+        "name": "The Walls of Ba Sing Se",
+        "pct": 1.7980636237897634,
+        "prev": 28.92,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 26.07,
+        "diff": 0.4400000000000013,
+        "name": "Hexing Squelcher",
+        "pct": 1.7167381974248979,
+        "prev": 25.63,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 23.82,
+        "diff": 0.370000000000001,
+        "name": "Icetill Explorer",
+        "pct": 1.5778251599147166,
+        "prev": 23.45,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 34.58,
+        "diff": 0.509999999999998,
+        "name": "Doubling Season",
+        "pct": 1.496918109773989,
+        "prev": 34.07,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 22.71,
+        "diff": 0.3100000000000023,
+        "name": "Exalted Sunborn",
+        "pct": 1.3839285714285816,
+        "prev": 22.4,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 10.78,
+        "diff": 0.1399999999999988,
+        "name": "Blazemire Verge",
+        "pct": 1.315789473684199,
+        "prev": 10.64,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 14.89,
+        "diff": 0.19000000000000128,
+        "name": "Fomori Vault",
+        "pct": 1.2925170068027299,
+        "prev": 14.7,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 12.79,
+        "diff": 0.15999999999999837,
+        "name": "Improvisation Capstone",
+        "pct": 1.2668250197941278,
+        "prev": 12.63,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 45.3,
+        "diff": 0.5499999999999972,
+        "name": "Agatha's Soul Cauldron",
+        "pct": 1.2290502793296025,
+        "prev": 44.75,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 19.28,
+        "diff": 0.23000000000000043,
+        "name": "Dawnsire, Sunstar Dreadnought",
+        "pct": 1.2073490813648315,
+        "prev": 19.05,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 57.18,
+        "diff": 0.6799999999999997,
+        "name": "Roaming Throne",
+        "pct": 1.203539823008849,
+        "prev": 56.5,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 16.18,
+        "diff": 0.1899999999999995,
+        "name": "Bloom Tender",
+        "pct": 1.1882426516572826,
+        "prev": 15.99,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 40.21,
+        "diff": 0.46999999999999886,
+        "name": "Ouroboroid",
+        "pct": 1.182687468545543,
+        "prev": 39.74,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 15.64,
+        "diff": 0.17999999999999972,
+        "name": "Uthros, Titanic Godcore",
+        "pct": 1.164294954721861,
+        "prev": 15.46,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 12.97,
+        "diff": 0.14000000000000057,
+        "name": "Enduring Tenacity",
+        "pct": 1.091192517537027,
+        "prev": 12.83,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 39.25,
+        "diff": 0.39000000000000057,
+        "name": "Quantum Riddler",
+        "pct": 1.0036026762738048,
+        "prev": 38.86,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 49.17,
+        "diff": 0.480000000000004,
+        "name": "Elspeth, Storm Slayer",
+        "pct": 0.9858287122612528,
+        "prev": 48.69,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 33.09,
+        "diff": 0.3200000000000003,
+        "name": "Summon: Bahamut",
+        "pct": 0.9765028989929823,
+        "prev": 32.77,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 35.4,
+        "diff": 0.3299999999999983,
+        "name": "Wan Shi Tong, Librarian",
+        "pct": 0.9409751924721935,
+        "prev": 35.07,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 24.49,
+        "diff": 0.21999999999999886,
+        "name": "Cloud, Midgar Mercenary",
+        "pct": 0.9064688916357597,
+        "prev": 24.27,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 30.52,
+        "diff": 0.2699999999999996,
+        "name": "Krang, Utrom Warlord",
+        "pct": 0.8925619834710731,
+        "prev": 30.25,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 56.88,
+        "diff": 0.490000000000002,
+        "name": "Cavern of Souls",
+        "pct": 0.8689483951055187,
+        "prev": 56.39,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 57.57,
+        "diff": 0.45000000000000284,
+        "name": "Buster Sword",
+        "pct": 0.7878151260504251,
+        "prev": 57.12,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 38.04,
+        "diff": 0.269999999999996,
+        "name": "Bloodletter of Aclazotz",
+        "pct": 0.7148530579825152,
+        "prev": 37.77,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 19.08,
+        "diff": 0.129999999999999,
+        "name": "Evendo, Waking Haven",
+        "pct": 0.6860158311345594,
+        "prev": 18.95,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 108.31,
+        "diff": 0.6700000000000017,
+        "name": "The Soul Stone",
+        "pct": 0.6224451876625805,
+        "prev": 107.64,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 35.4,
+        "diff": 0.18999999999999773,
+        "name": "Delney, Streetwise Lookout",
+        "pct": 0.5396194262993403,
+        "prev": 35.21,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 16.88,
+        "diff": 0.08999999999999986,
+        "name": "Enduring Vitality",
+        "pct": 0.5360333531864196,
+        "prev": 16.79,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 20.72,
+        "diff": 0.08999999999999986,
+        "name": "Hexhaven Invigorator",
+        "pct": 0.4362578768783319,
+        "prev": 20.63,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 17.47,
+        "diff": 0.07000000000000028,
+        "name": "Bitterbloom Bearer",
+        "pct": 0.40229885057471426,
+        "prev": 17.4,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 19.7,
+        "diff": 0.07000000000000028,
+        "name": "Voice of Victory",
+        "pct": 0.3565970453387687,
+        "prev": 19.63,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 11.91,
+        "diff": 0.040000000000000924,
+        "name": "Dracogenesis",
+        "pct": 0.3369839932603279,
+        "prev": 11.87,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 40.35,
+        "diff": 0.0799999999999983,
+        "name": "Ojer Taq, Deepest Foundation // Temple of Civilization",
+        "pct": 0.1986590514030253,
+        "prev": 40.27,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 31.34,
+        "diff": 0.0,
+        "name": "Three Tree City",
+        "pct": 0.0,
+        "prev": 31.34,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 17.84,
+        "diff": 0.0,
+        "name": "Generous Plunderer",
+        "pct": 0.0,
+        "prev": 17.84,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 13.54,
+        "diff": 0.0,
+        "name": "Hedge Maze",
+        "pct": 0.0,
+        "prev": 13.54,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 13.21,
+        "diff": 0.0,
+        "name": "Redirect Lightning",
+        "pct": 0.0,
+        "prev": 13.21,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 12.68,
+        "diff": 0.0,
+        "name": "Caretaker's Talent",
+        "pct": 0.0,
+        "prev": 12.68,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 12.66,
+        "diff": 0.0,
+        "name": "Raucous Theater",
+        "pct": 0.0,
+        "prev": 12.66,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 13.19,
+        "diff": 0.0,
+        "name": "Ral, Crackling Wit",
+        "pct": 0.0,
+        "prev": 13.19,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 21.71,
+        "diff": -0.029999999999997584,
+        "name": "Bristly Bill, Spine Sower",
+        "pct": -0.13799448022078006,
+        "prev": 21.74,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 20.56,
+        "diff": -0.030000000000001137,
+        "name": "Beseech the Mirror",
+        "pct": -0.14570179698883506,
+        "prev": 20.59,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 13.9,
+        "diff": -0.08000000000000007,
+        "name": "Mox Jasper",
+        "pct": -0.5722460658082981,
+        "prev": 13.98,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 33.98,
+        "diff": -0.20000000000000284,
+        "name": "Ojer Axonil, Deepest Might // Temple of Power",
+        "pct": -0.5851375073142272,
+        "prev": 34.18,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 13.44,
+        "diff": -0.08000000000000007,
+        "name": "Ygra, Eater of All",
+        "pct": -0.5917159763313614,
+        "prev": 13.52,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 20.17,
+        "diff": -0.129999999999999,
+        "name": "Traveling Chocobo",
+        "pct": -0.6403940886699458,
+        "prev": 20.3,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 17.69,
+        "diff": -0.11999999999999744,
+        "name": "Maha, Its Feathers Night",
+        "pct": -0.6737787759685426,
+        "prev": 17.81,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 25.29,
+        "diff": -0.17999999999999972,
+        "name": "Craterhoof Behemoth",
+        "pct": -0.7067137809187268,
+        "prev": 25.47,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 25.12,
+        "diff": -0.21999999999999886,
+        "name": "Twinflame Tyrant",
+        "pct": -0.8681925808997588,
+        "prev": 25.34,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 14.92,
+        "diff": -0.21000000000000085,
+        "name": "Riverpyre Verge",
+        "pct": -1.3879709187045661,
+        "prev": 15.13,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 84.7,
+        "diff": -1.3599999999999994,
+        "name": "The Mind Stone",
+        "pct": -1.580292818963513,
+        "prev": 86.06,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 19.63,
+        "diff": -0.41000000000000014,
+        "name": "Bonehoard Dracosaur",
+        "pct": -2.045908183632735,
+        "prev": 20.04,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 29.86,
+        "diff": -0.6700000000000017,
+        "name": "Terror of the Peaks",
+        "pct": -2.194562725188345,
+        "prev": 30.53,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 17.92,
+        "diff": -0.4599999999999973,
+        "name": "Overlord of the Balemurk",
+        "pct": -2.502720348204556,
+        "prev": 18.38,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 56.31,
+        "diff": -1.6599999999999966,
+        "name": "Deep Space 9",
+        "pct": -2.8635501121269566,
+        "prev": 57.97,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 16.08,
+        "diff": -0.620000000000001,
+        "name": "Monument to Endurance",
+        "pct": -3.712574850299407,
+        "prev": 16.7,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 12.63,
+        "diff": -0.5999999999999996,
+        "name": "Sunbillow Verge",
+        "pct": -4.535147392290247,
+        "prev": 13.23,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 11.2,
+        "diff": -0.8300000000000001,
+        "name": "Ultron, Artificial Malevolence",
+        "pct": -6.89941812136326,
+        "prev": 12.03,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 16.53,
+        "diff": -1.2999999999999972,
+        "name": "Meticulous Archive",
+        "pct": -7.291082445316867,
+        "prev": 17.83,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 20.13,
+        "diff": -2.900000000000002,
+        "name": "Borg Cube",
+        "pct": -12.592270950933573,
+        "prev": 23.03,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 16.26,
+        "diff": -3.0599999999999987,
+        "name": "Captain James T. Kirk",
+        "pct": -15.83850931677018,
+        "prev": 19.32,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 17.82,
+        "diff": -3.6499999999999986,
+        "name": "Death Is Irrelevant",
+        "pct": -17.000465766185368,
+        "prev": 21.47,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 12.75,
+        "diff": -2.99,
+        "name": "The Earth Crystal",
+        "pct": -18.996188055908515,
+        "prev": 15.74,
+        "snapshot_date": "2026-12-22"
+      }
+    ],
+    "dropped_cards": [],
+    "gainers": [
+      {
+        "curr": 29.64,
+        "diff": 5.699999999999999,
+        "name": "Tezzeret, Cruel Captain",
+        "pct": 23.809523809523807,
+        "prev": 23.94,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 14.19,
+        "diff": 2.209999999999999,
+        "name": "Shadowy Backstreet",
+        "pct": 18.4474123539232,
+        "prev": 11.98,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 45.32,
+        "diff": 5.030000000000001,
+        "name": "Ugin, Eye of the Storms",
+        "pct": 12.484487465872428,
+        "prev": 40.29,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 18.94,
+        "diff": 1.9700000000000024,
+        "name": "Thundering Falls",
+        "pct": 11.608721272834428,
+        "prev": 16.97,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 39.43,
+        "diff": 2.979999999999997,
+        "name": "Gleaming Splendor",
+        "pct": 8.175582990397796,
+        "prev": 36.45,
+        "snapshot_date": "2026-12-28"
+      }
+    ],
+    "gainers_7d": [
+      {
+        "curr": 46.68,
+        "diff": 27.99,
+        "name": "Grand Abolisher",
+        "pct": 149.7592295345104,
+        "prev": 18.69,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 29.64,
+        "diff": 6.140000000000001,
+        "name": "Tezzeret, Cruel Captain",
+        "pct": 26.127659574468087,
+        "prev": 23.5,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 26.46,
+        "diff": 4.960000000000001,
+        "name": "Liliana, Dreadhorde General",
+        "pct": 23.06976744186047,
+        "prev": 21.5,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 14.19,
+        "diff": 2.289999999999999,
+        "name": "Shadowy Backstreet",
+        "pct": 19.24369747899159,
+        "prev": 11.9,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 11.63,
+        "diff": 1.8400000000000016,
+        "name": "Norman Osborn // Green Goblin",
+        "pct": 18.794688457609823,
+        "prev": 9.79,
+        "snapshot_date": "2026-12-22"
+      }
+    ],
+    "has_prev": true,
+    "legality_changes": [],
+    "losers": [
+      {
+        "curr": 11.2,
+        "diff": -0.19000000000000128,
+        "name": "Ultron, Artificial Malevolence",
+        "pct": -1.6681299385425925,
+        "prev": 11.39,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 26.46,
+        "diff": -0.4499999999999993,
+        "name": "Liliana, Dreadhorde General",
+        "pct": -1.6722408026755828,
+        "prev": 26.91,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 20.45,
+        "diff": -0.4700000000000024,
+        "name": "The Queen of Dale",
+        "pct": -2.246653919694084,
+        "prev": 20.92,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 20.72,
+        "diff": -1.2900000000000027,
+        "name": "Hexhaven Invigorator",
+        "pct": -5.8609722853248645,
+        "prev": 22.01,
+        "snapshot_date": "2026-12-28"
+      },
+      {
+        "curr": 17.82,
+        "diff": -1.259999999999998,
+        "name": "Death Is Irrelevant",
+        "pct": -6.6037735849056505,
+        "prev": 19.08,
+        "snapshot_date": "2026-12-28"
+      }
+    ],
+    "losers_7d": [
+      {
+        "curr": 16.53,
+        "diff": -1.2999999999999972,
+        "name": "Meticulous Archive",
+        "pct": -7.291082445316867,
+        "prev": 17.83,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 20.13,
+        "diff": -2.900000000000002,
+        "name": "Borg Cube",
+        "pct": -12.592270950933573,
+        "prev": 23.03,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 16.26,
+        "diff": -3.0599999999999987,
+        "name": "Captain James T. Kirk",
+        "pct": -15.83850931677018,
+        "prev": 19.32,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 17.82,
+        "diff": -3.6499999999999986,
+        "name": "Death Is Irrelevant",
+        "pct": -17.000465766185368,
+        "prev": 21.47,
+        "snapshot_date": "2026-12-22"
+      },
+      {
+        "curr": 12.75,
+        "diff": -2.99,
+        "name": "The Earth Crystal",
+        "pct": -18.996188055908515,
+        "prev": 15.74,
+        "snapshot_date": "2026-12-22"
+      }
+    ],
+    "new_entries": [],
+    "prev_date": "2026-12-28"
+  },
+  "format": "standard",
+  "generated_at": "2026-12-29T15:40:25.027926Z",
+  "slot": "evening"
+}
