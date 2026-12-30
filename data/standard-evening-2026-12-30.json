@@ -3966,9 +3966,7 @@
         "snapshot_date": "2026-12-23"
       }
     ],
-    "dropped_cards": [
-      "Ral, Crackling Wit"
-    ],
+    "dropped_cards": [],
     "gainers": [
       {
         "curr": 17.93,
@@ -4139,12 +4137,10 @@
         "snapshot_date": "2026-12-23"
       }
     ],
-    "new_entries": [
-      "King T'Challa // Black Panther, Hope Enduring"
-    ],
-    "prev_date": "2026-12-29"
+    "new_entries": [],
+    "prev_date": "2026-12-30"
   },
   "format": "standard",
-  "generated_at": "2026-12-30T14:56:14.604099Z",
+  "generated_at": "2026-12-30T23:03:43.028814Z",
   "slot": "evening"
 }
