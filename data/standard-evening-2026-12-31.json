@@ -3958,9 +3958,7 @@
         "snapshot_date": "2026-12-24"
       }
     ],
-    "dropped_cards": [
-      "King T'Challa // Black Panther, Hope Enduring"
-    ],
+    "dropped_cards": [],
     "gainers": [
       {
         "curr": 15.8,
@@ -4131,12 +4129,10 @@
         "snapshot_date": "2026-12-24"
       }
     ],
-    "new_entries": [
-      "The Wind Crystal"
-    ],
-    "prev_date": "2026-12-30"
+    "new_entries": [],
+    "prev_date": "2026-12-31"
   },
   "format": "standard",
-  "generated_at": "2026-12-31T15:09:00.141875Z",
+  "generated_at": "2026-12-31T23:58:42.066853Z",
   "slot": "evening"
 }
